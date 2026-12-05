@@ -1,0 +1,487 @@
+<!DOCTYPE html>
+<html class="no-js responsivelayout" data-pagename="Suchergebnisse" data-ptr="" data-zpdebug="false" lang="de" prefix="og: https://ogp.me/ns#">
+ <head>
+  <meta content="text/html; charset=utf-8" http-equiv="content-type"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  <meta content="" name="description"/>
+  <meta content="" name="keywords"/>
+  <meta content="Zeta Producer 17.0.2.0, ZP17F, 24.06.2025 04:13:44" name="generator"/>
+  <meta content="index, follow" name="robots"/>
+  <title>Suchergebnisse</title>
+  <meta content="website" property="og:type"/>
+  <meta content="Suchergebnisse" property="og:title"/>
+  <meta content="" property="og:description"/>
+  <meta content="http://www.cs.miami.edu/~visser/athome-quali/suchergebnisse.html" property="og:url"/>
+  <meta content="summary_large_image" property="twitter:card"/>
+  <meta content="Suchergebnisse" property="twitter:title"/>
+  <meta content="" property="twitter:description"/>
+  <script>
+		document.documentElement.className = document.documentElement.className.replace(/no-js/g, 'js');
+	</script>
+  <link href="assets/bundle.css?v=639063686732461732" rel="stylesheet"/>
+  <script src="assets/bundle.js?v=639063686732493201"></script>
+  <link href="http://www.cs.miami.edu/~visser/athome-quali/suchergebnisse.html" rel="canonical"/>
+  <link as="font" crossorigin="" href="assets/fonts/fontawesome-webfont.woff2?v=4.7.0" rel="preload" type="font/woff2"/>
+  <style>@media(prefers-reduced-motion:no-preference){@view-transition{navigation:auto;}::view-transition-group(root){animation: none;}}</style>
+  <link class="zpfaviconmeta" href="assets/favicon-16x16.png?v=2021070601" rel="shortcut icon" type="image/x-icon"/>
+ </head>
+ <body data-pageid="485" id="clean-style-responsive">
+  <a class="zp-skiplink" href="#zpMainContent">Zum Hauptinhalt springen</a>
+  <a id="top"></a>
+  <div id="wrapper">
+   <div id="framebox">
+    <div id="topline" role="banner">
+     <div id="webdescription">
+      <div id="logo">
+       <a href="index.html"><img alt="index.html" height="48" src="assets/logo.png" width="96"/></a>
+      </div>
+      <div id="webtext">
+       <div id="webname">
+        <a href="index.html">RoboCup@Home</a>
+       </div>
+       <div id="slogan">
+        Qualification material
+       </div>
+      </div>
+      <div class="clearx">
+      </div>
+     </div>
+     <div class="desktop" id="search">
+      <script>
+		function getParameterByNamesearchform(name) {
+			name = name.replace(/[\[]/, "\\\[").replace(/[\]]/, "\\\]");
+			var regexS = "[\\?&]" + name + "=([^&#]*)";
+			var regex = new RegExp(regexS);
+			var results = regex.exec(window.location.search);
+			if(results == null) {
+				return "";
+			}
+			else {
+				return decodeURIComponent(results[1].replace(/\+/g, " "));
+			}
+		}
+		function encode_htmlsearchform(astring) { //helps prevent XSS e.g. when printing search strings
+			astring = typeof astring !== 'undefined' ? astring : "";
+
+			astring = astring.replace(/</g, "&lt;");
+			astring = astring.replace(/>/g, "&gt;");
+			astring = astring.replace(/"/g, "&quo" + "t;");
+			astring = astring.replace(/'/g, "&#x27;");
+			astring = astring.replace(/\//g, "&#x2F;");
+			astring = astring.replace(/\[\$/g, "");
+			astring = astring.replace(/\$\]/g, "");
+
+			return astring;
+		}
+		function searchsearchform() {
+			var formId = "searchform";
+			if (document.getElementById(formId).q.value == 'Search term') {
+				return false;
+			}
+			else if ($z.trim(document.getElementById(formId).q.value).length === 0) {
+				alert("Please enter a search term");
+				return false;
+			}
+			else{
+				return;
+			}
+		}
+	</script>
+      <form action="suchergebnisse.html" class="zpsearchform" id="searchform" method="get" name="searchengine1" onsubmit="return searchsearchform()" role="search">
+       <input aria-label="Suchbegriff" class="zpsearchfield typetext" id="searchfield" name="q" placeholder="Search term" title="Suche" type="text"/>
+       <input alt="Search" aria-label="Suchen" class="zpsearchbutton" id="searchbutton" name="submit" src="assets/stock-images/magnifier.png" title="Suchen" type="image"/>
+      </form>
+      <script>
+	$(document).ready(function(){
+		// set form field value to searchstring
+		var tmpSearchstring = getParameterByNamesearchform("q");
+		if ( tmpSearchstring ){
+			// fill layout searchfield with searchsting
+			document.getElementById("searchform").q.value = tmpSearchstring;
+			// fill search page searchfield with searchsting
+			document.getElementById("zpsearchengine").q2.value = tmpSearchstring;
+			// focus search page searchfield
+			document.getElementById("zpsearchengine").q2.focus();
+		}
+	});
+	</script>
+     </div>
+     <div class="clearx">
+     </div>
+    </div>
+    <div id="navbar">
+     <a aria-label="Menü ein-/ausblenden" class="tabletonly" href="#" id="mobilenavtoggle">Menü</a>
+     <div class="mobile" id="msearch">
+      <script>
+		function getParameterByNamemsearchform(name) {
+			name = name.replace(/[\[]/, "\\\[").replace(/[\]]/, "\\\]");
+			var regexS = "[\\?&]" + name + "=([^&#]*)";
+			var regex = new RegExp(regexS);
+			var results = regex.exec(window.location.search);
+			if(results == null) {
+				return "";
+			}
+			else {
+				return decodeURIComponent(results[1].replace(/\+/g, " "));
+			}
+		}
+		function encode_htmlmsearchform(astring) { //helps prevent XSS e.g. when printing search strings
+			astring = typeof astring !== 'undefined' ? astring : "";
+
+			astring = astring.replace(/</g, "&lt;");
+			astring = astring.replace(/>/g, "&gt;");
+			astring = astring.replace(/"/g, "&quo" + "t;");
+			astring = astring.replace(/'/g, "&#x27;");
+			astring = astring.replace(/\//g, "&#x2F;");
+			astring = astring.replace(/\[\$/g, "");
+			astring = astring.replace(/\$\]/g, "");
+
+			return astring;
+		}
+		function searchmsearchform() {
+			var formId = "msearchform";
+			if (document.getElementById(formId).q.value == 'Search term') {
+				return false;
+			}
+			else if ($z.trim(document.getElementById(formId).q.value).length === 0) {
+				alert("Please enter a search term");
+				return false;
+			}
+			else{
+				return;
+			}
+		}
+	</script>
+      <form action="suchergebnisse.html" class="zpsearchform" id="msearchform" method="get" name="searchengine1" onsubmit="return searchmsearchform()" role="search">
+       <input aria-label="Suchbegriff" class="zpsearchfield typetext" id="msearchfield" name="q" placeholder="Search term" title="Suche" type="text"/>
+       <input alt="Search" aria-label="Suchen" class="zpsearchbutton" id="msearchbutton" name="submit" src="assets/stock-images/magnifier.png" title="Suchen" type="image"/>
+      </form>
+      <script>
+	$(document).ready(function(){
+		// set form field value to searchstring
+		var tmpSearchstring = getParameterByNamemsearchform("q");
+		if ( tmpSearchstring ){
+			// fill layout searchfield with searchsting
+			document.getElementById("msearchform").q.value = tmpSearchstring;
+			// fill search page searchfield with searchsting
+			document.getElementById("zpsearchengine").q2.value = tmpSearchstring;
+			// focus search page searchfield
+			document.getElementById("zpsearchengine").q2.focus();
+		}
+	});
+	</script>
+     </div>
+     <ul class="zpmarkactive default mainmenu touchhovermenu clickhovermenu out" data-breakpointmobilemenu="768" role="menu">
+      <li class="zpnodefaults dropdown" role="menuitem"><a data-isredirected="false" href="index.html">Home</a></li>
+      <li class="zpnodefaults dropdown" role="menuitem"><a data-isredirected="false" href="teams.html">Team</a></li>
+      <li class="zpnodefaults dropdown" role="menuitem"><a data-isredirected="false" href="schedule.html">Description</a></li>
+      <li class="zpnodefaults dropdown" role="menuitem"><a data-isredirected="false" href="live-stream.html">Publications</a></li>
+      <li class="zpnodefaults dropdown" role="menuitem"><a data-isredirected="false" href="venue.html">Videos</a></li>
+      <li class="zpnodefaults dropdown" role="menuitem"><a data-isredirected="false" href="repositories.html">Repositories</a></li>
+      <li class="zpnodefaults dropdown" role="menuitem"><a data-isredirected="false" href="participants.html">Participations</a></li>
+     </ul>
+     <script>
+	$z(document).ready(function(){	
+		// run only (in output), if above script loaded/executed and thus defined zp_navmenu
+		// disable JS cached menu for now
+		if ( typeof(DISABLEDFORNOW_zp_navmenu) !== "undefined" && "false" !== 'true' ){
+			function markActiveInMenu(menuString, zproot=""){
+				var $menuString = $z('<div/>').html(menuString); // converts menuString into a jQuery object
+				var zproot = $menuString.find('ul.zpmarkactive').attr('data-zproot') || "";
+				if ( zproot !== "" ){
+					zproot = new URL(zproot).pathname;
+					// add trailing slash to url, only if it is missing (important if site isn't published into web-root)
+					if (zproot.substr(-1) !== '/'){
+						 zproot += '/';
+					}
+				}
+				
+				var ptr = $z("html").attr("data-ptr") || "";
+				var urlOfCurrentPage = document.location.pathname.replace("/external-preview/", "");
+				// if current page is empty because user just typed in domain into the browser-location or no filename is given (i.e. only a diretory) , get it from the canonical
+				if ( urlOfCurrentPage == "" || urlOfCurrentPage.substr(-1) == "/" ){
+					if ( $z('link[rel="canonical"]').attr("href") ){
+						// get filename out of canonical href
+						urlOfCurrentPage = new URL($z('link[rel="canonical"]').attr("href")).pathname; 
+					}
+					else{
+						// assume index.html as a fallback if no canonical exists
+						urlOfCurrentPage = "index.html";
+					}
+				}
+				// replace zproot in case project is published to a subfolder
+				urlOfCurrentPage = urlOfCurrentPage.replace(zproot, "");
+				
+				var searchPattern = 'href="' + urlOfCurrentPage + '" data-isredirected="false"' ;
+				// set regex and escape some special chars which are used for regex syntax
+				var re = new RegExp(escapeRegExp(searchPattern),"gi");
+				//debug.log(`urlOfCurrentPage: ${urlOfCurrentPage}  zproot: ${zproot}  menuString: ${menuString}`);
+				menuString = menuString.replace(re, 'class="active" ' + searchPattern);	
+				//debug.log(`menuString replaced: ${menuString}`)
+				// prefix urls (not beginning with *:// or // with path to root, so nested pages work
+				menuString = menuString.replace(/href="(?!\w*:\/\/|\/\/)/gi, "href=\"" + ptr);	
+				
+				return menuString;
+			}
+			function escapeRegExp(str) {
+				return str.replace(/([.*+?^!:${}()|\[\]\/\\])/g, "\\$1");
+			}
+			$z('ul.zpmarkactive').replaceWith(markActiveInMenu(zp_navmenu));
+			$z('ul.zpmarkactive li:has(a.active)').addClass('active');	
+			$z('ul.zpmarkactive').removeClass("zpmarkactive");
+		}
+		else{
+			// we find the active page's a-tag and then walk upwards the dom marking the respective parent li as active/open
+			$z('ul.zpmarkactive.default li a.active').parents('li').each(function(index){
+				var that = this;
+				// do not add open class to immediate parent li
+				if ( index > 0 ){
+					$z(that).addClass('open');
+				}
+				$z(that).addClass('active');
+				//$z(that).find('> a').addClass('active');
+			});
+			$z("ul.zpmarkactive.default").removeClass("zpmarkactive");
+		}		
+	});
+</script>
+     <div class="clearfix">
+     </div>
+    </div>
+    <div id="contentbox">
+     <div id="content">
+      <div class="zparea zpgrid" data-areaname="Standard" data-numcolumns="" data-pageid="485" id="zpMainContent" role="main">
+       <div class="zpContainer first last" data-zpeleel="container" data-zpleid="42" id="container_42">
+        <div class="zpRow standard" data-row-id="88">
+         <div class="zpColumn odd zpColumnWidth1 c12 first last" data-column-id="100" style="">
+          <div class="zpColumnItem">
+           <div class="articlearea zpwSuche" data-article-id="1394" data-zpleid="1394" id="a1394">
+            <script class="zpsearchinlinescript">
+			// prevent being abused for searchspam by blocking the results-page from being indexed by crawlers
+			// http://yourflyisopen.com/article/you-done-brang-it-on-yourself/
+			$z('head meta[name="robots"]').attr("content", "noindex");
+			
+			function getParameterByName(name)
+			{
+				name = name.replace(/[\[]/, "\\\[").replace(/[\]]/, "\\\]");
+				var regexS = "[\\?&]" + name + "=([^&#]*)";
+				var regex = new RegExp(regexS);
+				var results = regex.exec(window.location.search);
+				if(results == null) {
+					return "";
+				}
+				else {
+					return decodeURIComponent(results[1].replace(/\+/g, " "));
+				}
+			}
+	
+			function encode_html(astring) //helps prevent XSS e.g. when printing search strings
+			{
+				astring = typeof astring !== 'undefined' ? astring : "";
+
+				astring = astring.replace(/</g, "&lt;");
+				astring = astring.replace(/>/g, "&gt;");
+				astring = astring.replace(/"/g, "&quo" + "t;");
+				astring = astring.replace(/'/g, "&#x27;");
+				astring = astring.replace(/\//g, "&#x2F;");
+				astring = astring.replace(/\[\$/g, "");
+				astring = astring.replace(/\$\]/g, "");
+						
+				return astring;
+			}
+
+			function search()
+			{
+			  if ( document.forms.searchengine.q.value.length == 0)
+			  {
+				alert("Please enter a search term");
+				return false;
+			  }
+			}
+						
+			document.write( "<form id=\"zpsearchengine\" name=\"searchengine\" method=\"get\" onSubmit=\"return search()\" class=\"SO-SiteSearchForm zp-form zp14 autohidelabels\" style=\"margin-bottom: 20px;\"‚>" );
+			document.write( "<div class=\"resizablefield c12 fieldinnewline nofloat\"><label class=\"field\" for=\"q2\">Search term</label> <input placeholder=\"Search term\" class=\"typetext\" type=\"text\" id=\"q2\" name=\"q\" size=\"20\" style=\"margin: 0;\" /></div> <input type=\"submit\" class=\"button\" value=\"Search\" />" );
+			document.write( "</form>" );
+
+
+			var c = getParameterByName("q");
+			
+			if ( c === "" ) {
+				// if q parameter is absent, it may be old search tags are in use which just pass a string as query
+				c = decodeURIComponent(window.location.search.substring(1));
+				// zp internal preview mode
+				
+			}
+			if ( c != null && c != "" ) {
+			  // < and > aren't included in index, so get rid of them in the searchstring too
+			  // i.e. "1<10" will search for "1 10"
+			  c = c.replace(/</g, " ").replace(/>/g, " ");
+			
+			  var aName = new Array(9);
+			  var aDescription = new Array(9);
+			  var aURL = new Array(9);
+			  var aTarget = new Array(9);
+			  var aKeys = new Array(9);
+				
+ 
+						aName[0] = "Home";
+						aDescription[0] = "";
+						aURL[0] = "index.html";
+						aTarget[0] = "";
+						aKeys[0] = "home herzlich willkommen the university of miami (um) and florida international (fiu) formed the robocanes-visage team to participate in dspl within robocup@home community um&#x27;s robocanes has been active since 2010 two other leagues as well soccer spl 3d simulation dr ubbo visser  who leads robocup 2000 visage (affective social computing laboratory) lab from fiu creates engaging socially intelligent agents that can interact with humans innovative ways through expressive multi-modal interaction is lead by christine lisetti one founders affective research field we propose combine our strengths conduct on toyota hsr advance state art social human service robots for which represents best test bed environments our human-robotic involves topics user interfaces robotics approach leverage latest progress affective computing ai address challenges";
+				
+ 
+						aName[1] = "Team";
+						aDescription[1] = "";
+						aURL[1] = "teams.html";
+						aTarget[1] = "";
+						aKeys[1] = "team ubbo visser is a computer science faculty and participated in the robocup community various functions teams since 2000 he started with soccer simulation league (2d 3d) then founded more from bremen university germany (together thomas roefer) the ssl team b-smart german 4ll (also together h.-d burkhard humboldt berlin) since 2008 he works at of miami where robocanes 3d moved to spl part @home league (dspl&#x2F;hsr) 2018 has taken an active role as member tc oc exec trustee 2007-2012 2018-present was vice-president 2018-2019 co-organized 2006 christine lisetti s long-term research goal create digital engaging socially intelligent agents that can interact naturally humans via expressive multi-modalities variety contexts involving socio-emotional content (e.g empathetic health coach social companion cyber-therapy tutoring system serious&#x2F;educational game) her therefore lies intersection human-computer interaction affective computing (she co-founded ieee transactions on affective computing) artificial intelligence emotion personality theories communication disciplines providing visages be particularly helpful healthcare education) shengxin (anthony) luo ph d student dean&#x27;s fellow computer science department been 2016 undergraduate extensive knowledge mathematics awarded both departmental honor mathematics outstanding senior math um researcher lab 2019 his current tasks are program autonomous robots perform complex stable motion planning by utilizing concepts algebraic differential geometry sydney dspl competition designated leader for upcoming 2021 also involved several publications group katarzyna pasternak pursuing doctoral degree interests human-robot collaboration robotic systems she joined robocup@home domestic standard platform served technical committee executive 2024 in 2023 she received silvia coradeschi award young female distinguished julio ojalvo currently phd department 2022 focuses synthetic data generation object detection mobile robotics his work centers developing high-quality simulation pipelines generate diverse realistic training strengthen perception models reduce reliance costly real-world collection by exploring techniques such advanced compositing domain randomization physically informed rendering aims improve robustness generalizability operating dynamic environments julio’s broader span vision robot autonomy challenges bridging sim-to-real gap motivated problem how reliably perceive interpret world using limited onboard resources through efforts contributes lab’s mission creating scalable data-driven approaches next-generation platforms teams members incepted january 2010 usa under supervision dr designed developed implemented its agent framework software ground up it evolved flexible platform contributed over 40 years for  will visage fiu (florida international university) led faculty who one founders computing field lisetti&#x27;s known virtual social agents we intent combine groups effort form strong aiming toyota&#x27;s hsr former pedro pena joseph masterjohn lloyd beaufils chloe arluck michael davis zishi wu philip mackenna rahul dass simon jaimes senior dep include machine learning computer&#x2F;robotic joining 2025 focused implementation segmentation extend existing pipeline christopher duarte lie navigation localization eindhoven netherlands";
+				
+ 
+						aName[2] = "Description";
+						aDescription[2] = "";
+						aURL[2] = "schedule.html";
+						aTarget[2] = "";
+						aKeys[2] = "description approach&#x2F;description human robot interaction requires abounding robust motions that need to be concurrently enacted coordinated and conducted while all along ensuring not only full safety human users but also acceptance specifically robots for the home environment have already proven successful in commercial products (e.g roomba vacuum cleaner) these are usually single-tasked or fully socially competent yet visions of service would sophisticated enough ensure their humans’ private homes abound i.e whose range (and planning of) enable them conduct typical domestic tasks vacuuming rooms grasping delivering beverages at cock tails parties) do so a appropriate manner indeed order spaces behaving using similar patterns found human-human social communication is likely feel more natural pleasant easy interact with humans than otherwise for example if user addresses it it’s performing its task clean table might engage new concurrent necessary conducting ”main” e.g turn slightly towards express interest (at very least) nod understanding establish eye contact convey sense commitment among other behaviors we propose research on toyota hsr advance state art which robocup@home represents one best test bed environments our human-robotic involves topics intelligent interfaces robotics approach leverage latest progress affective computing agents ai address challenges toyota’s multi-dof arm mobility high-end sound microphone array this noisy voice recognition computer display an excellent platform embody integration um’s robocanes agent fiu visage the will mainly responsible managing controlling navigation object manipulation etc handle human’s automatic facial expression synthesis 3d-graphics gesture integration coordination both toward coherent engaging multimodal model tandem by our collaborating team researchers conveniently located miami university florida international";
+				
+ 
+						aName[3] = "Publications";
+						aDescription[3] = "";
+						aURL[3] = "live-stream.html";
+						aTarget[3] = "";
+						aKeys[3] = "publications co-organized robocup workshops at icra&#x2F;iros conferences pasternak k ferrein a jacoff leonetti m saidi schwertfeger s ka-man sheh r virts a.m “ shared challenges in human-centered and resilient robotic autonomy ” the 2026 ieee international conference on robotics automation (icra 2026) workshop hart j sugiura visser u wachsmuth enhancing service robots for future homes insights learnings 2024 2024) forum benchmarking autonomous real life ieee&#x2F;rsj intelligent systems (iros2024) foronda c downs (2026) social pediatric asthma education pilot study icsr  ai 2025 lecture notes computer science() vol 16131 springer singapore link ojalvo duarte luo ycb@home large scale synthetic object detection dataset @home league in robot world cup (pp ) cham publishing (2025) quantitative comparison of vision performance the hsr gazebo vs isaac simulator 339-350) lisetti (2024) 3d multimodal socially interactive with chatgpt active listening 2023 42-53) nature switzerland wu z (2022) towards building rapport a human support 2021 214-225) (2021) let&#x27;s be friends rapport-building embodied conversational agent nhri workshop hri ’21 arxiv preprint arxiv:2103.04498 reflective building-pilot (master&#x27;s thesis university miami) pedro peña ubbo (2020) itp inverse trajectory planning pose prediction künstliche intelligenz 34(2) pp 209-225 june 2020 doi https:&#x2F;&#x2F;doi.org&#x2F;10.1007&#x2F;s13218-020-00658-7 adaptive walk-kick bipedal stefan chalup et al editor 2019 soccer xxiii berlin &#x2F; heidelberg best paper award candidate rahul dass nick petersen marisa omori it’s not just black white classifying defendant mugshots based multidimensionality race ethnicity l paull brown (ed.) proceedings 17th 238-245) xplore 10.1109&#x2F;crv50864.2020.00039 pena christine mihai polceanu eeva real-time web-based affective agents human-robot interface dirk holz katie genter maarouf saad oskar von stryk editors 2018 xxii s(pp 262-274) joseph masterjohn an omni-directional kick engine humanoid parameter optimization hidehisa akiyama oliver obst claude sammut flavio tonidandel 385-397) 2017 xxi andreas seekircher lipm-based dynamic walk using model kuenstliche (ki) special issue 30(3):1–12 july 2016 amini g ruiz (2015) hapfacs 3.0 open-source facs-based facial expression generator speaking virtual characters transactions computing vol 6(4) pp-348-360 saminda abeyruwan dilip sarkar faisal sikder semi-automatic extraction training examples from sensor readings posture monitoring sensors 16(13):5406–5415 april ramesh baral ugan yasavur spoken dialog brief health interventions sonia chernova kris hauser chad jenkins maja mataríc andrea thomaz manuela veloso aaai fall symposium ai-hri series pages 2–4 press 2014";
+				
+ 
+						aName[4] = "Videos";
+						aDescription[4] = "";
+						aURL[4] = "venue.html";
+						aTarget[4] = "";
+						aKeys[4] = "videos hsr videos robocup qualification 2026 qualification video dspl 2021 extra video (simulation) 2020 2019 2018 all bring me challenge at wrs (10&#x2F;2018) navigation hri pick and place object (09&#x2F;2108) motions open refrigerator gripper motions from different angles front  top dishwasher (06&#x2F;2018) posture mimicking emotion mirroring on 3d eca (03&#x2F;2021) itp inverse trajectory planning for human pose prediction (06&#x2F;2020 ) speech person recognition (robocup 2018) eeva-hsr greetings konnichiwa pound-it shaka (03&#x2F;2018) first impression of eeva (02&#x2F;2018)";
+				
+ 
+						aName[5] = "Repositories";
+						aDescription[5] = "";
+						aURL[5] = "repositories.html";
+						aTarget[5] = "";
+						aKeys[5] = "repositories we have published software in the past that has been shown to be reusable by communities of respective projects for instance hapfacs [1] cited 15 times and promising involvement various furthermore we rllib [2] a framework for reinforcement learning 2015 it garnered attention when presented at robocup symposium used least one piece research on malware detection bidoki et al [3] plan create modular sustainable open-source packages based conduct with toyota hsr robot same manner as done a docker file deploy-ready git repository from 2021 is also available [4] reza amini christine lisetti hapfacs an open source api&#x2F;software generate facs-based expressions ecas animation corpus generation in affective computing intelligent interaction (acii) 2013 humaine association conference pages 270–275 ieee https:&#x2F;&#x2F;ascl.cis.fiu.edu&#x2F;hapfacs-open-source-softwareapi-download.html saminda abeyruwan ubbo visser c library predict control represent learnable knowledge using on&#x2F;off policy robot soccer world cup ixx  356–364 springer repository url jalili tajoddin] seyyed mojtaba saeed asghar tajoddin pbmmd novel multi-process engineering applications artificial intelligence 60:57–70 2017 ojalvo j duarte luo s pasternak k u (2026) ycb@home large scale synthetic object detection dataset @home league 2025 https:&#x2F;&#x2F;github.com&#x2F;robocanes&#x2F;hsr_isaac_vision dockerfile https:&#x2F;&#x2F;github.com&#x2F;robocanes&#x2F;wrs2020-robocup-challenge";
+				
+ 
+						aName[6] = "Participations";
+						aDescription[6] = "";
+						aURL[6] = "participants.html";
+						aTarget[6] = "";
+						aKeys[6] = "participations #d0d0d0 previous robocup participations robocanes is the university of miami robotic soccer team the led by dr ubbo visser we participated in three leagues a) standard platform league (spl) b) 3d simulation and c) dspl active since 2010 achievements winner german open 2011 us 2015 finalist world robot summit 2018 cup mexico 2012 brazil 2014 iran 3rd place asian 2025 semi-finalist 2017 1&#x2F;4 final 2013 stage ii @home 2021 (simulation) 2022 2023 2024 prior to founded co-founded virtual werder (university bremen germany) team (sony aibo robots 4ll) early 2000s won worldcup 2004 he also b-smart as part a student&#x27;s project at was from 2002-2007 excelled into final several cases research topics include learnable knowledge representation biped walking control multi-agent cooperation communication self-localization parameter optimization reinforcement learning computer vision our members have served on organizing committee technical executive for different katarzyna pasternak  (@home) oc tc ec current tony luo 2019 pedro pena 2019-2021";
+				
+ 
+						aName[7] = "Suchergebnisse";
+						aDescription[7] = "";
+						aURL[7] = "suchergebnisse.html";
+						aTarget[7] = "";
+						aKeys[7] = "suchergebnisse";
+				
+						aName[8] = "";
+						aDescription[8] = "";
+						aURL[8] = "";
+						aKeys[8] = "";
+					
+	 
+			  var kw = c;
+			  if (kw != "") {
+				kw = kw.toLowerCase();
+				document.write( '<p class="restitle">Results for &quot;<span style="font-weight:bold">' + encode_html(kw) + '</span>&quot;:</p>' );
+				var nFound = 0;
+				var i;
+				document.write( "<div class='SO-SiteSearchList'>" );
+				function Trim(txt) {
+					var i=0, j=txt.length-1;
+					while (i<txt.length && txt.charAt(i) == " ") i++; // von Anfang und Ende nach nicht Leerzeichen
+					while (j>=0 && txt.charAt(j) == " ") j--;		  // suchen 
+					return txt.substring(i, j+1);
+				}
+
+				kw = Trim (kw);
+				// da im index "." und "-" durch leerzeichen ersetzt sind, müssen wir im Suchstring das selbe machen damit wir korrekte Matches erhalten
+				// no longer needed in ZP 11.2 as the index is fixed
+				//kw = kw.replace(/\./g, " ");
+				//kw = kw.replace(/\-/g, " ");
+				// da im index " und ' entfernt sind, müssen wir im Suchstring das selbe machen damit wir korrekte Matches erhalten
+				kw = kw.replace(/\"/g, "");
+				kw = kw.replace(/\'/g, "");
+	
+				var temp = encode_html(kw);
+				var field = temp.split(" ");
+				var NumberOfWords = field.length;
+				
+				var nFound = 0;
+				var foundWords = 0;
+				for(a=0; a<9; a++) //Felder hochzählen
+				{
+					foundWords = 0;
+					for (y=0; y<NumberOfWords; y++) //jedes Wort testen
+					{
+							kw = field[y];
+							if (aKeys[a].indexOf( kw ) >= 0) // Wenn Wort vorhanden..
+							{
+								foundWords++; 
+							}
+					}	
+					if (foundWords==NumberOfWords) // wenn alle Wörter in dem Feld gefunden wurden
+					{
+						nFound++;
+						document.write("<div class=\"SO-SiteSearchResult\">");
+						document.write('<h3><a href="' + aURL[a] + '?q=' + encodeURIComponent(c) + '" target="' +  aTarget[a] + '">' + encode_html(aName[a]) + '</a></h3>');
+						document.write('<div class="search-description">' + 	encode_html(aDescription[a]) + '</div>' );
+						document.write("</div>");
+					}
+				}
+				document.write( "</div>" );
+				if (nFound == 0){
+				  document.write( "No pages found." );
+				}
+				else{
+				  document.write( '<span class="rescount">' + nFound + ' Results</span>' );
+				}
+			  }
+			}
+			else {
+				document.write("<p>Please enter a search term</p>");
+			}
+		</script>
+           </div>
+          </div>
+         </div>
+        </div>
+       </div>
+      </div>
+      <div class="clearx">
+      </div>
+     </div>
+     <div class="clearx">
+     </div>
+    </div>
+    <div class="clearfix" id="footer" role="contentinfo">
+     <div class="" id="xmenu">
+      <a class="xmenulink" href="index.html">Home</a>
+     </div>
+     <div id="footerinfo">
+      © RoboCanes DSPL 2022 Qualification material -
+      <a class="zp" href="https://www.zeta-producer.com/de/index.html" rel="sponsored nofollow" target="_blank">Erstellt mit dem Website-Baukasten Zeta Producer</a>
+     </div>
+    </div>
+   </div>
+  </div>
+  <script>
+	$z(document).ready(function () {
+		// switches the Mobile Navigation-Menu on/off, when "Menu" link is clicked.
+		$z("a#mobilenavtoggle").on("click", function(e){
+			e.preventDefault();
+			$z("#navbar, #navbar ul.mainmenu").toggleClass("on");
+		});
+	});
+</script>
+  <!--
+* Layout: Clean Style Responsive
+* $Id: default.html 2024-09-09 12:39:44 +0200 Stefan S  e030a45e50af540872e280ce2a91b2309f85199c $
+-->
+ </body>
+</html>
