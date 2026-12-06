@@ -46,6 +46,7 @@ The workflow uses the [official Astro action](https://docs.astro.build/en/guides
 | Shared header, navigation, footer, metadata  | `src/layouts/Layout.astro`               |
 | Colors, typography, responsive styles        | `src/styles/global.css`                  |
 | Team bios, publications, workshop references | `src/data/content.json`                  |
+| Team page, former members, photo gallery     | `src/pages/teams.astro`                  |
 | Video links                                  | `src/data/videos.ts`                     |
 | Research description                         | `src/pages/schedule.astro`               |
 | Repositories                                 | `src/pages/repositories.astro`           |

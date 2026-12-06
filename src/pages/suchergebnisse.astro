@@ -5,6 +5,7 @@ import Icon from "../components/Icon.astro";
 import content from "../data/content.json";
 import { videoGroups } from "../data/videos";
 import { url } from "../lib/paths";
+import { personId } from "../lib/team";
 const pages = [
   {
     title: "RoboCanes @Home",
@@ -61,7 +62,7 @@ const entries = [
     title: p.name,
     category: "Team",
     description: `${p.role}. ${p.bio.join(" ")}`,
-    path: "teams.html",
+    path: `teams.html#${personId(p.name)}`,
   })),
   ...content.publications.map((p) => ({
     title: p.text,

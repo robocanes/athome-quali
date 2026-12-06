@@ -659,30 +659,58 @@ svg {
 .page-content {
   padding-bottom: 80px;
 }
-.content-intro {
+.team-intro {
   font-size: 1.125rem;
-  max-width: 800px;
+  max-width: 850px;
   color: var(--muted);
-  margin-bottom: 38px;
+  margin-bottom: 32px;
 }
-.team-grid {
+.team-intro p + p {
+  font-size: 1rem;
+}
+.team-intro a {
+  color: var(--green);
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.team-jump-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px 32px;
+  padding-block: 18px;
+  border-block: 1px solid var(--line);
+  font-size: 0.875rem;
+  color: var(--green);
+  font-weight: 600;
+}
+.team-jump-links a:hover {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.team-profiles {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 36px 28px;
+  grid-template-columns: 1fr;
 }
 .person {
+  display: grid;
+  grid-template-columns: 200px minmax(0, 1fr);
+  gap: 36px;
+  align-items: start;
   border-top: 1px solid var(--line);
-  padding-top: 20px;
+  padding-block: 36px;
   min-width: 0;
 }
+.person:first-child {
+  border-top: 0;
+}
 .person-photo {
-  height: 260px;
+  height: auto;
   width: 100%;
+  aspect-ratio: 4 / 5;
   object-fit: cover;
   object-position: center 30%;
   border-radius: 6px;
   background: var(--tint);
-  margin-bottom: 20px;
 }
 .person-placeholder {
   display: flex;
@@ -695,7 +723,7 @@ svg {
   letter-spacing: -0.05em;
 }
 .person h2 {
-  font-size: 1.2rem;
+  font-size: 1.5rem;
   letter-spacing: -0.025em;
   line-height: 1.4;
 }
@@ -704,19 +732,12 @@ svg {
   color: var(--green);
   margin-top: 7px;
 }
-.person details {
-  margin-top: 15px;
+.person-bio {
+  max-width: 76ch;
+  margin-top: 20px;
   color: var(--muted);
-  font-size: 0.875rem;
-}
-.person summary {
-  font-size: 0.8125rem;
-  font-weight: 600;
-  color: var(--green);
-  width: fit-content;
-}
-.person details p {
-  margin-top: 15px;
+  font-size: 1rem;
+  line-height: 1.8;
 }
 .team-alumni {
   margin-top: 64px;
@@ -736,15 +757,24 @@ svg {
   color: var(--muted);
   font-size: 0.9375rem;
 }
-.team-history-photo {
-  margin-top: 48px;
+.team-gallery {
+  margin-top: 56px;
+  border-top: 1px solid var(--line);
+  padding-top: 40px;
 }
-.team-history-photo img {
+.team-gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 28px;
+}
+.team-gallery-grid img {
   width: 100%;
+  height: auto;
+  aspect-ratio: 890 / 350;
   border-radius: 6px;
 }
-.team-history-photo figcaption {
-  font-size: 0.8125rem;
+.team-gallery-grid figcaption {
+  font-size: 0.875rem;
   color: var(--muted);
   margin-top: 10px;
 }
@@ -1161,12 +1191,6 @@ input[type="search"]::placeholder {
     gap: 45px;
     grid-template-columns: 1fr 280px;
   }
-  .team-grid {
-    gap: 30px 22px;
-  }
-  .person-photo {
-    height: 230px;
-  }
 }
 @media (max-width: 900px) {
   .desktop-nav,
@@ -1296,11 +1320,9 @@ input[type="search"]::placeholder {
   .research-sidebar {
     padding: 22px;
   }
-  .team-grid {
-    grid-template-columns: 1fr 1fr;
-  }
-  .person-photo {
-    height: 280px;
+  .person {
+    grid-template-columns: 160px minmax(0, 1fr);
+    gap: 28px;
   }
   .video-feature {
     gap: 25px;
@@ -1529,25 +1551,28 @@ input[type="search"]::placeholder {
   .page-content {
     padding-bottom: 45px;
   }
-  .content-intro {
+  .team-intro {
     font-size: 1rem;
     margin-bottom: 25px;
   }
-  .team-grid {
-    gap: 27px 18px;
+  .person {
+    grid-template-columns: 1fr;
+    gap: 22px;
+    padding-block: 28px;
   }
   .person-photo {
-    height: 200px;
-    margin-bottom: 16px;
+    max-width: 220px;
+    margin-bottom: 0;
   }
   .person h2 {
-    font-size: 1rem;
+    font-size: 1.35rem;
   }
-  .person .role {
-    font-size: 0.75rem;
+  .person-bio {
+    margin-top: 16px;
   }
-  .person details {
-    font-size: 0.8125rem;
+  .team-gallery-grid {
+    grid-template-columns: 1fr;
+    gap: 24px;
   }
   .team-alumni {
     margin-top: 40px;
@@ -1648,12 +1673,6 @@ input[type="search"]::placeholder {
   }
 }
 @media (max-width: 380px) {
-  .team-grid {
-    grid-template-columns: 1fr;
-  }
-  .person-photo {
-    height: 320px;
-  }
   .qualification-panel {
     grid-template-columns: 1fr;
   }
@@ -1694,7 +1713,6 @@ input[type="search"]::placeholder {
 .footer-links,
 .input-group label,
 .person .role,
-.person summary,
 .result-count {
   font-size: 0.875rem;
 }
@@ -1702,7 +1720,7 @@ input[type="search"]::placeholder {
 .publication-full p,
 .workshop-list p,
 .repo-card p,
-.person details,
+.person-bio,
 .history-note p,
 .committee p,
 .achievement-row p {

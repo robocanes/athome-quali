@@ -3,6 +3,7 @@ import Layout from "../layouts/Layout.astro";
 import PageHeading from "../components/PageHeading.astro";
 import content from "../data/content.json";
 import { url } from "../lib/paths";
+import { personId } from "../lib/team";
 const alumni = [
   "Pedro Pena",
   "Joseph Masterjohn",
@@ -13,66 +14,126 @@ const alumni = [
   "Philip MacKenna",
   "Rahul Dass",
 ];
+const gallery = [
+  {
+    image: "img_4265-large.jpg",
+    caption: "RoboCanes · 2017",
+    alt: "The RoboCanes soccer team with their robots on a competition field",
+  },
+  {
+    image: "ascl_groupphoto-2-large.jpg",
+    caption: "VISAGE Lab · Florida International University",
+    alt: "Members of FIU’s VISAGE research lab together outdoors",
+  },
+  {
+    image: "de284a5e509c46858da6d49414779c9d-large.png",
+    caption: "RoboCanes · 2018–2020",
+    alt: "RoboCanes team members on the University of Miami campus",
+  },
+  {
+    image: "img_0570-1-large.png",
+    caption: "RoboCanes at RoboCup · Team archive",
+    alt: "RoboCanes researchers with their HSR robot behind a RoboCup sign",
+  },
+  {
+    image: "robocanesteamphoto-1-large.jpg",
+    caption: "RoboCanes and Toyota HSR · Team archive",
+    alt: "RoboCanes team members with their Toyota HSR at RoboCup",
+  },
+  {
+    image: "img_8319-1-large.jpg",
+    caption: "At the competition · Team archive",
+    alt: "Three RoboCanes team members with their robot at a RoboCup venue",
+  },
+];
 ---
 
-<Layout title="Our team" active="Team">
+<Layout
+  title="Our team"
+  active="Team"
+  description="Meet the RoboCanes team and VISAGE collaborators: full biographies, research interests, former HSR members, and team photographs."
+>
   <PageHeading
     eyebrow="The people behind the robots"
     title="Meet RoboCanes."
     description="Researchers, students, and collaborators working across robot autonomy, computer vision, and human–robot interaction."
   />
   <div class="container page-content">
-    <p class="content-intro">
-      Founded at the University of Miami in January 2010 under Dr. Ubbo Visser,
-      RoboCanes has grown from robot soccer into service robotics. Our @Home
-      research builds on years of collaboration with Dr. Christine Lisetti and
-      FIU’s VISAGE lab.
-    </p>
-    <div class="team-grid">
+    <div class="team-intro">
+      <p>
+        RoboCanes was founded in January 2010 at the University of Miami under
+        the supervision of Dr. Ubbo Visser. The team developed its autonomous
+        agent framework and software from the ground up in the 3D Soccer
+        Simulation and Standard Platform leagues, building a flexible research
+        platform that has contributed to more than 40 publications.
+      </p>
+      <p>
+        For RoboCup@Home, RoboCanes joined forces with the{" "}
+        <a href="https://ascl.cis.fiu.edu/">VISAGE lab</a> at Florida International
+        University. Led by Dr. Christine Lisetti, the lab researches affective
+        computing and 3D virtual social agents. The collaboration brought these
+        strengths together around Toyota’s HSR for the 2018 Domestic Standard
+        Platform League and established the foundation for our social robotics
+        research.
+      </p>
+    </div>
+    <nav class="team-jump-links" aria-label="Team page sections">
+      <a href="#team-members">Team members</a>
+      <a href="#former-members">Former HSR members</a>
+      <a href="#team-gallery">Team photos</a>
+    </nav>
+    <section class="team-profiles" id="team-members" aria-label="Team members and research collaborators">
       {
         content.team.map((person) => (
-          <article class="person">
+          <article class="person" id={personId(person.name)} aria-labelledby={`${personId(person.name)}-name`}>
             {person.image ? (
               <img
                 class="person-photo"
                 src={url(`media/images/${person.image}`)}
                 alt={person.name}
-                width="450"
-                height="450"
+                width="449"
+                height="560"
                 loading="lazy"
               />
             ) : (
               <div class="person-photo person-placeholder" aria-hidden="true">
-                CD
+                {person.name.split(" ").map((part) => part[0]).join("")}
               </div>
             )}
-            <>
-              <h2>{person.name}</h2>
+            <div class="person-copy">
+              <h2 id={`${personId(person.name)}-name`}>{person.name}</h2>
               <p class="role">{person.role}</p>
-            </>
-            <details>
-              <summary>Research & biography</summary>
-              {person.bio.map((p) => (
-                <p>{p}</p>
-              ))}
-            </details>
+              <div class="person-bio">
+                {person.bio.map((paragraph) => <p>{paragraph}</p>)}
+              </div>
+            </div>
           </article>
         ))
       }
-    </div>
-    <section class="team-alumni">
-      <h2>Former HSR team members</h2><ul class="name-list">
+    </section>
+    <section class="team-alumni" id="former-members" aria-labelledby="former-members-title">
+      <h2 id="former-members-title">Former HSR team members</h2>
+      <ul class="name-list">
         {alumni.map((name) => <li>{name}</li>)}
       </ul>
     </section>
-    <figure class="team-history-photo">
-      <img
-        src={url("media/images/de284a5e509c46858da6d49414779c9d-large.png")}
-        width="890"
-        height="350"
-        loading="lazy"
-        alt="RoboCanes team members on the University of Miami campus"
-      /><figcaption>From the archive: RoboCanes, 2018–2020.</figcaption>
-    </figure>
+    <section class="team-gallery" id="team-gallery" aria-labelledby="team-gallery-title">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">From the team archive</p>
+          <h2 id="team-gallery-title">The people along the way.</h2>
+        </div>
+      </div>
+      <div class="team-gallery-grid">
+        {gallery.map((photo) => (
+          <figure>
+            <a href={url(`media/images/${photo.image}`)} aria-label={`View full-size photo: ${photo.caption}`}>
+              <img src={url(`media/images/${photo.image}`)} width="890" height="350" loading="lazy" alt={photo.alt} />
+            </a>
+            <figcaption>{photo.caption}</figcaption>
+          </figure>
+        ))}
+      </div>
+    </section>
   </div>
 </Layout>
