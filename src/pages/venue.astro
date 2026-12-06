@@ -1,8 +1,10 @@
 ---
 import Interior from '../layouts/Interior.astro';
+import Icon from '../components/Icon.astro';
 const miami = 'https://www.cs.miami.edu/home/visser/';
 const archive = [
   { title: 'Previous qualifications', items: [
+    ['2026 qualification · Toyota HSR', 'media/files/robocanes_quali_2026.mp4'],
     ['2021 extra qualification · simulation', miami+'dspl-quali/HSR-pickplacebasket.mp4'], ['2020 qualification', miami+'dspl-quali/dspl2020-quali.mp4'],
     ['2019 qualification', miami+'dspl-quali/dspl2019-quali.mp4'], ['2018 qualification', miami+'tmp/hsr/RoboCanes-VISAGE.mp4']
   ]},
@@ -17,7 +19,12 @@ const archive = [
   ]}
 ];
 ---
-<Interior href="venue.html"><section id="qualification"><h2>2026 qualification video</h2>
-<video class="video-player" aria-label="RoboCanes 2026 qualification demonstration" controls preload="none" playsinline poster="images/qualification.webp"><source src="media/files/robocanes_quali_2026.mp4" type="video/mp4"/></video>
-<p><a href="media/files/robocanes_quali_2026.mp4">Open the video file</a></p></section>
-<section><h2>Video archive</h2><div class="archive-grid">{archive.map(group => <div><h3>{group.title}</h3><ul>{group.items.map(([label,url]) => <li><a href={url}>{label}</a></li>)}</ul></div>)}</div></section></Interior>
+<Interior href="venue.html"><section id="qualification"><h2>2027 qualification video</h2>
+<p>Fourier GR-2 humanoid robot · Open Platform League · RoboCup@Home 2027</p>
+<!-- Replace this placeholder with the 2027 qualification video when it is available. -->
+<div class="video-placeholder" role="note" aria-label="2027 qualification video coming soon">
+  <Icon name="play" size={44}/>
+  <strong>Video coming soon</strong>
+  <p>The 2027 qualification video will be added here.</p>
+</div></section>
+<section id="video-archive"><h2>Toyota HSR video archive</h2><p>These videos document RoboCanes’ earlier Toyota HSR platform in previous qualifications and competitions.</p><div class="archive-grid">{archive.map(group => <div><h3>{group.title}</h3><ul>{group.items.map(([label,url]) => <li><a href={url}>{label}</a></li>)}</ul></div>)}</div></section></Interior>

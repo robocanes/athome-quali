@@ -10,7 +10,7 @@ const { title, description, active = '' } = Astro.props;
   <meta charset="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/>
   <meta name="description" content={description}/><meta name="theme-color" content="#005030"/>
   <link rel="icon" type="image/png" href="images/robocanes.png"/>
-  <title>{title} · RoboCanes–VISAGE</title>
+  <title>{title} · RoboCanes</title>
   <noscript><style>
     @media (max-width: 850px) {
       .header-inner { flex-wrap: wrap; padding-block: 1rem; }
@@ -31,7 +31,7 @@ const { title, description, active = '' } = Astro.props;
   </nav>
 </div></header>
 <main id="main"><slot/></main>
-<footer><div class="wrap foot"><div><strong>RoboCanes <span>×</span> VISAGE</strong><p>University of Miami &amp; Florida International University</p></div><a href="index.html">RoboCup@Home · 2026 qualification</a></div></footer>
+<footer><div class="wrap foot"><div><strong>RoboCanes</strong><p>University of Miami</p></div><a href="index.html">RoboCup@Home · 2027 qualification</a></div></footer>
 <script is:inline>
   const menu = document.querySelector('.menu-toggle');
   const nav = document.querySelector('#site-nav');

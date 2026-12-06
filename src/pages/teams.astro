@@ -2,14 +2,15 @@
 import Interior from '../layouts/Interior.astro';
 import people from '../data/people.json';
 const gallery = [
-  ['robocanes-2017', 'RoboCanes, 2017'], ['visage-lab', 'VISAGE Lab at FIU'], ['robocanes-2018', 'RoboCanes, 2018–2020'],
+  ['robocanes-2017', 'RoboCanes, 2017'], ['robocanes-2018', 'RoboCanes, 2018–2020'],
   ['team', 'RoboCanes at RoboCup'], ['robocanes-team', 'RoboCanes team members'], ['competition-team', 'The team at competition']
 ];
 ---
 <Interior href="teams.html">
-  <section class="prose"><h2>RoboCanes and VISAGE</h2>
+  <section class="prose"><h2>RoboCanes at the University of Miami</h2>
     <p>Dr. Ubbo Visser founded RoboCanes at the University of Miami in January 2010. The team developed its autonomous agent software for the 3D Soccer Simulation League and the Standard Platform League. That framework has supported more than 40 publications.</p>
-    <p>For RoboCup@Home, RoboCanes joined forces with FIU’s <a href="http://ascl.cis.fiu.edu/">VISAGE Lab</a>. Led by Dr. Christine Lisetti, the lab studies 3D virtual social agents. The teams have worked together on Toyota’s Human Support Robot for the Domestic Standard Platform League since 2018.</p>
+    <p>For RoboCup@Home, RoboCanes studies autonomous navigation, object manipulation, and human–robot interaction to help service robots carry out everyday tasks in domestic environments.</p>
+    <p>The team’s current robot is the Fourier GR-2 humanoid, used for the Open Platform League at RoboCup@Home 2027. The Toyota HSR featured in earlier competitions and qualification material.</p>
   </section>
   <section><h2>Team members</h2><div class="people">{people.map(p =>
     <article class="person">{p.photo && <a href={'images/'+p.photo} aria-label={'View portrait of '+p.name}><img src={'images/'+p.photo} alt={p.name} loading="lazy"/></a>}

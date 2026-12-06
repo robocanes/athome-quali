@@ -3,35 +3,30 @@ import Layout from '../layouts/Layout.astro';
 import Icon from '../components/Icon.astro';
 import { sections } from '../data/sections';
 ---
-<Layout title="RoboCup@Home qualification 2026" description={sections[0].summary} active="index.html">
+<Layout title="RoboCup@Home qualification 2027" description={sections[0].summary} active="index.html">
 <section class="hero"><div class="wrap hero-inner">
   <div class="hero-copy">
-    <div class="eyebrow"><span></span>2026 qualification</div>
-    <h1>RoboCup<span class="at">@</span>Home<br/><em>RoboCanes–VISAGE</em></h1>
-    <p>A joint team from the University of Miami and Florida International University exploring how service robots can help people at home.</p>
+    <div class="eyebrow"><span></span>2027 qualification</div>
+    <h1>RoboCup<span class="at">@</span>Home<br/><em>RoboCanes</em></h1>
+    <p>A team from the University of Miami exploring how service robots can help people at home.</p>
     <div class="actions"><a class="button primary" href="venue.html#qualification"><Icon name="play" size={17}/>Qualification video</a><a class="button secondary" href="teams.html">Meet the team</a></div>
   </div>
   <figure class="plate">
     <div class="plate-grid" aria-hidden="true"></div><div class="ring" aria-hidden="true"></div>
     <span class="mark m1" aria-hidden="true"></span><span class="mark m2" aria-hidden="true"></span>
     <span class="mark m3" aria-hidden="true"></span><span class="mark m4" aria-hidden="true"></span>
-    <div class="robot-mask"><img src="images/toyota-hsr.webp" width="820" height="1093" alt="The team’s Toyota Human Support Robot with the VISAGE agent on its screen" fetchpriority="high"/></div>
-    <figcaption><span class="figure-line"></span><b>Toyota HSR</b><small>Human Support Robot</small></figcaption>
+    <div class="robot-image"><img src="images/fourier_gr2_u_sim.jpeg" width="1121" height="1110" alt="Fourier GR-2 humanoid robot in simulation with a University of Miami logo on its chest" fetchpriority="high"/></div>
+    <figcaption><span class="figure-line"></span><b>Fourier GR-2</b><small>Humanoid robot · Simulation</small></figcaption>
   </figure>
 </div></section>
 <section class="materials wrap" aria-labelledby="materials-title">
-  <div class="section-heading"><h2 id="materials-title">Qualification materials</h2><span class="edition">Domestic Standard Platform League</span></div>
+  <div class="section-heading"><h2 id="materials-title">Qualification materials</h2><span class="edition">Open Platform League</span></div>
   <div class="card-grid">{sections.filter(s => s.image).map(s =>
     <a class="photo-card" href={s.href}>
-      <div class="card-photo"><img src={'images/' + s.image} alt={s.alt} width="760" height="380" loading="lazy"/></div>
+      <div class:list={['card-photo', { 'card-photo-contain': s.imageFit === 'contain' }]}><img src={'images/' + s.image} alt={s.alt} width="760" height="380" loading="lazy"/></div>
       <div class="card-copy"><h3>{s.title}</h3><p>{s.summary}</p></div>
     </a>)}</div>
   <div class="resource-links">{sections.slice(4).map(s =>
     <a href={s.href}><Icon name={s.icon!} size={23}/><span><b>{s.title}</b><small>{s.summary}</small></span></a>)}</div>
 </section>
-<section class="collaboration"><div class="wrap collab-inner">
-  <div><div class="eyebrow"><span></span>The collaboration</div><h2>Two labs in Miami</h2></div>
-  <div><p>At the <a href="https://www.as.miami.edu/">University of Miami</a>, RoboCanes is led by <a href="https://www.cs.miami.edu/~visser/">Dr. Ubbo Visser</a>. The lab brings experience in autonomous robotics from the Standard Platform and 3D Soccer Simulation leagues. The team has competed in RoboCup since 2010.</p>
-  <p>FIU’s VISAGE Lab, led by <a href="https://users.cs.fiu.edu/~lisetti/">Dr. Christine Lisetti</a>, develops socially intelligent agents that communicate through speech, facial expressions, and gestures. Together, the labs bring these capabilities to Toyota’s Human Support Robot.</p></div>
-</div></section>
 </Layout>
