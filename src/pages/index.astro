@@ -23,7 +23,7 @@ import { sections } from '../data/sections';
   <div class="section-heading"><h2 id="materials-title">Qualification materials</h2><span class="edition">Open Platform League</span></div>
   <div class="card-grid">{sections.filter(s => s.image).map(s =>
     <a class="photo-card" href={s.href}>
-      <div class:list={['card-photo', { 'card-photo-contain': s.imageFit === 'contain' }]}><img src={'images/' + s.image} alt={s.alt} width="760" height="380" loading="lazy"/></div>
+      <div class:list={['card-photo', { 'card-photo-contain': s.imageFit === 'contain' }]}><img src={'images/' + s.image} alt={s.alt} width="760" height="380" loading="lazy" style={{ objectPosition: s.imagePosition }}/></div>
       <div class="card-copy"><h3>{s.title}</h3><p>{s.summary}</p></div>
     </a>)}</div>
   <div class="resource-links">{sections.slice(4).map(s =>

@@ -15,13 +15,6 @@
     ]
   },
   {
-    "name": "Simon Jaimes",
-    "photo": "77fa5dd6-e9da-4763-b742-9b5f7c84abbe.webp",
-    "paragraphs": [
-      "Simon Jaimes is a senior at the Computer Science Department at the University of Miami. His interests include machine learning and computer/robotic vision. Since joining RoboCanes in 2025, Simon has focused on implementation of segmentation models to extend existing pipeline."
-    ]
-  },
-  {
     "name": "Christopher Duarte",
     "photo": null,
     "paragraphs": [
@@ -32,7 +25,7 @@
     "name": "Shengxin (Anthony) Luo",
     "photo": "tony.webp",
     "paragraphs": [
-      "Shengxin (Anthony) Luo is a Ph. D. student and Dean's Fellow at the University of Miami Computer Science department, where he has been since 2016 as an undergraduate student. He has extensive knowledge in mathematics and has been awarded both Departmental Honor of Mathematics and Outstanding Senior in Mathematics from the Math department at UM. He has been a researcher in the RoboCanes lab since 2019, and his current research tasks are to program autonomous robots to perform complex and stable motion planning by utilizing concepts from algebraic and differential geometry. He participated in RoboCup Sydney DSPL league competition and is the designated team leader for the upcoming RoboCup 2021. He was also involved in several publications by the RoboCanes research group."
+      "Shengxin (Anthony) Luo is a Ph. D. student and Dean's Fellow at the University of Miami Computer Science department, where he has been since 2016 as an undergraduate student. He has extensive knowledge in mathematics and has been awarded both Departmental Honor of Mathematics and Outstanding Senior in Mathematics from the Math department at UM. He has been a researcher in the RoboCanes lab since 2019, and his current research tasks are to program autonomous robots to perform complex and stable motion planning by utilizing concepts from algebraic and differential geometry. He participated in RoboCup Sydney DSPL league competition and was the designated team leader for RoboCup 2021. He was also involved in several publications by the RoboCanes research group."
     ]
   },
   {

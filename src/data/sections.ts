@@ -1,6 +1,6 @@
 export const sections = [
   { label: 'Overview', href: 'index.html', title: 'RoboCup@Home qualification', summary: 'RoboCanes uses the Fourier GR-2 humanoid robot for RoboCup@Home 2027 in the Open Platform League.' },
-  { label: 'Team', href: 'teams.html', title: 'Meet the team', summary: 'The RoboCanes researchers at the University of Miami.', image: 'team.webp', alt: 'RoboCanes researchers at a RoboCup competition', icon: 'team' },
+  { label: 'Team', href: 'teams.html', title: 'Meet the team', summary: 'The RoboCanes researchers at the University of Miami.', image: '2026_competition_team.jpg', imagePosition: 'top', alt: 'The RoboCanes team with their robot at the 2026 competition', icon: 'team' },
   { label: 'Approach', href: 'schedule.html', title: 'Research approach', summary: 'Research with the Fourier GR-2 humanoid robot for the RoboCup@Home 2027 Open Platform League.', image: 'fourier_gr2_u_sim.jpeg', imageFit: 'contain', alt: 'Fourier GR-2 humanoid robot in simulation', icon: 'robot' },
   { label: 'Videos', href: 'venue.html', title: 'Qualification videos', summary: 'Watch the robot perform domestic tasks in qualification and competition.', image: 'qualification.webp', alt: 'Toyota HSR during an earlier qualification demonstration', icon: 'play' },
   { label: 'Publications', href: 'live-stream.html', title: 'Publications', summary: 'Papers and workshops on service robotics, perception, and human–robot interaction.', icon: 'book' },

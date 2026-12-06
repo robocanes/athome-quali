@@ -2,8 +2,9 @@
 import Interior from '../layouts/Interior.astro';
 import people from '../data/people.json';
 const gallery = [
-  ['robocanes-2017', 'RoboCanes, 2017'], ['robocanes-2018', 'RoboCanes, 2018–2020'],
-  ['team', 'RoboCanes at RoboCup'], ['robocanes-team', 'RoboCanes team members'], ['competition-team', 'The team at competition']
+  ['robocanes-2017.webp', 'RoboCanes, 2017'], ['robocanes-2018.webp', 'RoboCanes, 2018–2020'],
+  ['team.webp', 'RoboCanes, 2022'], ['robocanes-team.webp', 'RoboCanes, 2023'], ['competition-team.webp', 'RoboCanes, 2024'],
+  ['2026_competition_team.jpg', 'RoboCanes, 2026', 'top']
 ];
 ---
 <Interior href="teams.html">
@@ -15,7 +16,7 @@ const gallery = [
   <section><h2>Team members</h2><div class="people">{people.map(p =>
     <article class="person">{p.photo && <a href={'images/'+p.photo} aria-label={'View portrait of '+p.name}><img src={'images/'+p.photo} alt={p.name} loading="lazy"/></a>}
     <h3>{p.name}</h3>{p.paragraphs.map(t => <p>{t}</p>)}</article>)}</div></section>
-  <section><h2>Former HSR team members</h2><p>Pedro Pena, Joseph Masterjohn, Lloyd Beaufils, Chloe Arluck, Michael Davis, Zishi Wu, Philip MacKenna, and Rahul Dass.</p></section>
-  <section><h2>Team photographs</h2><div class="team-gallery">{gallery.map(([id, label]) =>
-    <figure><a href={'images/'+id+'.webp'}><img src={'images/'+id+'.webp'} alt={label} loading="lazy"/></a><figcaption>{label}</figcaption></figure>)}</div></section>
+  <section><h2>Former RoboCanes team members</h2><p>Pedro Pena, Joseph Masterjohn, Lloyd Beaufils, Chloe Arluck, Michael Davis, Zishi Wu, Philip MacKenna, Rahul Dass, and Simon Jaimes.</p></section>
+  <section><h2>Team photographs</h2><div class="team-gallery">{gallery.map(([filename, label, position = 'center']) =>
+    <figure><a href={'images/'+filename}><img src={'images/'+filename} alt={label} loading="lazy" style={{ objectPosition: position }}/></a><figcaption>{label}</figcaption></figure>)}</div></section>
 </Interior>
