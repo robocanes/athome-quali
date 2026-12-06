@@ -20,7 +20,10 @@ jobs:
       - name: Check out repository
         uses: actions/checkout@v7
         with:
-          lfs: true
+          lfs: false
+
+      - name: Download published Git LFS assets
+        run: git lfs pull --include="public/**" --exclude=""
 
       - name: Install, build, and upload site
         uses: withastro/action@v6
