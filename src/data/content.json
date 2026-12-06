@@ -1,0 +1,261 @@
+{
+  "workshops": [
+    {
+      "text": "Pasternak, K., Ferrein, A., Jacoff, A., Leonetti, M., Saidi, K., Schwertfeger, S., Ka-Man Sheh, R., Virts, A.M.. “ Shared Challenges in Human-Centered and Resilient Robotic Autonomy ”, The 2026 IEEE International Conference on Robotics and Automation (ICRA 2026). Workshop.",
+      "links": []
+    },
+    {
+      "text": "Pasternak, K., Hart, J., Leonetti, M., Sugiura, K., Visser, U., Wachsmuth, S.. “ Enhancing Service Robots for Future Homes: Insights and Learnings ”, The 2024 IEEE International Conference on Robotics and Automation (ICRA 2024). Forum.",
+      "links": []
+    },
+    {
+      "text": "Pasternak, K., Hart, J., Leonetti, M., Sugiura, K., Visser, U., Wachsmuth, S.. “ Benchmarking Autonomous Service Robotics in Real Life ”. The 2024 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS2024). Workshop.",
+      "links": []
+    }
+  ],
+  "publications": [
+    {
+      "text": "Pasternak, K., Foronda, C., Downs, C., Visser, U. (2026). Social Robots for Pediatric Asthma Education: A Pilot Study. ICSR + AI 2025. Lecture Notes in Computer Science(), vol 16131. Springer, Singapore.",
+      "links": [
+        {
+          "text": "link",
+          "url": "https://www.cs.miami.edu/home/visser/tmp/hsr/Kasia-ICSR25.pdf"
+        }
+      ]
+    },
+    {
+      "text": "Ojalvo, J. , Duarte, C., Luo, S., Pasternak, K., Visser, U. (2026). YCB@Home: A Large Scale Synthetic Object Detection Dataset for RoboCup @Home League. In Robot World Cup 2025 (pp. ). Cham: Springer International Publishing.",
+      "links": [
+        {
+          "text": "link",
+          "url": "https://www.cs.miami.edu/home/visser/tmp/hsr/Julio-RoboCup2025.pdf"
+        }
+      ]
+    },
+    {
+      "text": "Duarte, C., Luo, S., Ojalvo, J., Pasternak, K., & Visser, U. (2025). A Quantitative Comparison of Vision Performance for the HSR: Gazebo vs. Isaac Simulator. In Robot World Cup 2024 (pp. 339-350). Cham: Springer International Publishing.",
+      "links": [
+        {
+          "text": "link",
+          "url": "https://link.springer.com/chapter/10.1007/978-3-031-85859-8_29"
+        }
+      ]
+    },
+    {
+      "text": "Pasternak, K., Duarte, C., Ojalvo, J., Lisetti, C., & Visser, U. (2024). 3D Multimodal Socially Interactive Robot with ChatGPT Active Listening. In Robot World Cup 2023 (pp. 42-53). Cham: Springer Nature Switzerland.",
+      "links": [
+        {
+          "text": "link",
+          "url": "https://link.springer.com/chapter/10.1007/978-3-031-55015-7_4"
+        }
+      ]
+    },
+    {
+      "text": "Pasternak, K., Wu, Z., Visser, U., & Lisetti, C. (2022). Towards Building Rapport with a Human Support Robot. In Robot World Cup 2021 (pp. 214-225). Cham: Springer International Publishing.",
+      "links": [
+        {
+          "text": "link",
+          "url": "https://visage.cs.fiu.edu/wp-content/uploads/sites/75/2021/06/Pasternak-HSR-eEVA-rapport-RoboCup-2021.pdf"
+        }
+      ]
+    },
+    {
+      "text": "Pasternak, K., Wu, Z., Visser, U., & Lisetti, C. (2021). Let's be friends! A Rapport-Building 3D Embodied Conversational Agent for the Human Support Robot. nHRI workshop at HRI ’21. arXiv preprint arXiv:2103.04498 .",
+      "links": [
+        {
+          "text": "arXiv:2103.04498",
+          "url": "https://arxiv.org/abs/2103.04498"
+        }
+      ]
+    },
+    {
+      "text": "Pasternak, K. (2021). Reflective Embodied Conversational Agent for Human Support Robot in Rapport Building-Pilot Study (Master's thesis, University of Miami).",
+      "links": [
+        {
+          "text": "link",
+          "url": "https://scholarship.miami.edu/esploro/outputs/graduate/Reflective-Embodied-Conversational-Agent-for-Human/991031577988502976"
+        }
+      ]
+    },
+    {
+      "text": "Pedro Peña and Ubbo Visser (2020). ITP: Inverse Trajectory Planning for Human Pose Prediction. Künstliche Intelligenz , 34(2), pp. 209-225, June 2020, DOI: https://doi.org/10.1007/s13218-020-00658-7",
+      "links": [
+        {
+          "text": "https://doi.org/10.1007/s13218-020-00658-7",
+          "url": "https://doi.org/10.1007/s13218-020-00658-7"
+        }
+      ]
+    },
+    {
+      "text": "Pedro Peña and Ubbo Visser (2020). Adaptive Walk-Kick on a Bipedal Robot . In Stefan Chalup et al., editor, RoboCup 2019: Robot Soccer World Cup XXIII. Springer Berlin / Heidelberg, 2020. Best Paper Award Candidate",
+      "links": [
+        {
+          "text": "Adaptive  Walk-Kick on a Bipedal Robot",
+          "url": "https://2019.robocup.org/downloads/program/PenaVisser2019.pdf"
+        }
+      ]
+    },
+    {
+      "text": "Rahul Dass, Nick Petersen, Ubbo Visser and Marisa Omori (2020): It’s Not Just Black and White: Classifying Defendant Mugshots Based on the Multidimensionality of Race and Ethnicity. In L. Paull and M. Brown (ed.), Proceedings of the 17th Computer and Robot Vision, (pp 238-245), IEEE Xplore, DOI 10.1109/CRV50864.2020.00039 .",
+      "links": [
+        {
+          "text": "DOI  10.1109/CRV50864.2020.00039",
+          "url": "https://www.computerrobotvision.org/proceedings/pdfs/CRV2020-1ugoWdlO2rSdvYvbAocrmh/989100a238/989100a238.pdf"
+        }
+      ]
+    },
+    {
+      "text": "Pedro Pena, Christine Lisetti, Mihai Polceanu, and Ubbo Visser. eEVA: Real-time Web-based Affective Agents for Human-Robot Interface. In Dirk Holz, Katie Genter, Maarouf Saad, and Oskar von Stryk, editors, RoboCup 2018: Robot Soccer World Cup XXII. S(pp. 262-274), Springer Berlin / Heidelberg, 2019.",
+      "links": []
+    },
+    {
+      "text": "Pedro Pena, Joseph Masterjohn, and Ubbo Visser. An Omni-directional Kick Engine for Humanoid Robots with Parameter Optimization . In Hidehisa Akiyama, Oliver Obst, Claude Sammut, and Flavio Tonidandel, (pp. 385-397), editors, RoboCup 2017: Robot Soccer World Cup XXI . Springer Berlin / Heidelberg, 2018.",
+      "links": [
+        {
+          "text": "An  Omni-directional Kick Engine for Humanoid Robots with Parameter  Optimization",
+          "url": "http://www.cs.miami.edu/~visser/athome-quali/OmniKickPena2017.pdf"
+        }
+      ]
+    },
+    {
+      "text": "Andreas Seekircher and Ubbo Visser. An Adaptive LIPM-based Dynamic Walk using Model Parameter Optimization on Humanoid Robots . Kuenstliche Intelligenz (KI) , Special Issue RoboCup, 30(3):1–12, July 2016.",
+      "links": [
+        {
+          "text": "An Adaptive  LIPM-based Dynamic Walk using Model Parameter Optimization on Humanoid  Robots",
+          "url": "https://link.springer.com/article/10.1007/s13218-016-0437-9"
+        }
+      ]
+    },
+    {
+      "text": "R. Amini, C. L. Lisetti, and G. Ruiz (2015). HapFACS 3.0: Open-Source FACS-Based Facial Expression Generator for 3D speaking virtual characters . IEEE Transactions on Affective Computing , Vol. 6(4), pp-348-360.",
+      "links": [
+        {
+          "text": "Open-Source  FACS-Based Facial Expression Generator for 3D speaking virtual characters",
+          "url": "http://ascl.cis.fiu.edu/uploads/1/3/4/2/13423859/aminilisetti-hapfacs-taffc-2015-final.pdf"
+        }
+      ]
+    },
+    {
+      "text": "Saminda Abeyruwan, Dilip Sarkar, Faisal Sikder, and Ubbo Visser. Semi-Automatic Extraction of Training Examples from Sensor Readings for and Posture Monitoring . IEEE Sensors , 16(13):5406–5415, April 2016.",
+      "links": [
+        {
+          "text": "Semi-Automatic Extraction  of Training Examples from Sensor Readings for and Posture Monitoring",
+          "url": "http://ieeexplore.ieee.org/document/7460881/"
+        }
+      ]
+    },
+    {
+      "text": "Saminda Abeyruwan, Ramesh Baral, Ugan Yasavur, Christine Lisetti, and Ubbo Visser. Humanoid Robots and Spoken Dialog Systems for Brief Health Interventions . In Sonia Chernova, Kris Hauser, Chad Jenkins, Maja Mataríc, Andrea Thomaz, and Manuela Veloso, editors, AAAI Fall Symposium, AI-HRI Workshop, AAAI Fall Symposium Series, pages 2–4. AAAI press, 2014.",
+      "links": [
+        {
+          "text": "Humanoid  Robots and Spoken Dialog Systems for Brief Health Interventions",
+          "url": "https://www.aaai.org/ocs/index.php/FSS/FSS14/paper/viewFile/9122/9125"
+        }
+      ]
+    }
+  ],
+  "research": [
+    "Human robot interaction requires abounding robust motions that need to be concurrently enacted, coordinated, and conducted while, all along, ensuring not only full safety to human users, but also human acceptance. Specifically, while robots for the home environment have already proven successful in commercial products (e.g. Roomba vacuum cleaner), these are usually single-tasked, or not fully socially competent. Yet, visions of human service robots that would be sophisticated enough to ensure their acceptance in humans’ private homes abound: i.e. robots whose range of motions (and planning of) not only enable them to conduct typical domestic tasks (e.g. vacuuming rooms, grasping and delivering beverages at cock- tails parties), but enable them to do so in a socially appropriate manner. Indeed, in order for robots to be socially appropriate in human private spaces, behaving using similar patterns found in human-human social interaction and communication is likely to feel more natural, pleasant, and easy to interact with for humans, than otherwise. For example, if a human user addresses it while it’s performing its task to clean a table, a robot might need to engage in new motions concurrent to motions necessary for conducting its ”main” task: e.g. to turn slightly towards the user to express interest (at the very least), to nod to express understanding, to establish eye contact to convey a sense of commitment, among other socially appropriate behaviors. We propose to conduct research on Toyota HSR to advance the state of the art in social human service robots, for which RoboCup@Home represents one of the best test bed environments. Our human-robotic interaction research involves topics in socially intelligent user interfaces and robotics. Our approach is to leverage latest progress in affective social computing and socially intelligent agents, and in AI robotics to address RoboCup@Home challenges. Indeed, Toyota’s HSR, with its multi-DOF arm, full mobility, high-end sound, microphone array in this noisy environment for voice recognition, and computer display is an excellent platform to embody the integration of UM’s RoboCanes agent with the FIU VISAGE agent. The RoboCanes agent will be mainly responsible for managing and controlling navigation, object manipulation, grasping etc., while the VISAGE agent will handle the human’s automatic facial and facial expression recognition, voice recognition and synthesis, and 3D-graphics facial and gesture synthesis. Integration and coordination of both agents toward a coherent and engaging multimodal model of communication with the human user will be conducted in tandem by our collaborating team of researchers, both conveniently located in Miami, at the University of Miami and at Florida International University."
+  ],
+  "repositoryReferences": [
+    {
+      "text": "Reza Amini and Christine Lisetti. Hapfacs: An open source API/software to generate FACS-based expressions for ECAS animation and for corpus generation. In Affective Computing and Intelligent Interaction (ACII), 2013 Humaine Association Conference on, pages 270–275. IEEE, 2013. https://ascl.cis.fiu.edu/hapfacs-open-source-softwareapi-download.html",
+      "links": [
+        {
+          "text": "https://ascl.cis.fiu.edu/hapfacs-open-source-softwareapi-download.html",
+          "url": "https://ascl.cis.fiu.edu/hapfacs-open-source-softwareapi-download.html"
+        }
+      ]
+    },
+    {
+      "text": "Saminda Abeyruwan and Ubbo Visser. RLLib: C++ library to predict, control, and represent learnable knowledge using on/off policy reinforcement learning. In Robot Soccer World Cup IXX , pages 356–364. Springer, 2015, Repository URL: RLLib++ .",
+      "links": [
+        {
+          "text": "RLLib++",
+          "url": "https://github.com/samindaa/RLLib"
+        }
+      ]
+    },
+    {
+      "text": "Bidoki, Jalili, and Tajoddin] Seyyed Mojtaba Bidoki, Saeed Jalili, and Asghar Tajoddin. Pbmmd: A novel policy based multi-process malware detection. Engineering Applications of Artificial Intelligence , 60:57–70, 2017.",
+      "links": []
+    },
+    {
+      "text": "Ojalvo, J. , Duarte, C., Luo, S., Pasternak, K., Visser, U. (2026). YCB@Home: A Large Scale Synthetic Object Detection Dataset for RoboCup @Home League. In Robot World Cup 2025. https://github.com/robocanes/hsr_isaac_vision",
+      "links": [
+        {
+          "text": "https://github.com/robocanes/hsr_isaac_vision",
+          "url": "https://github.com/robocanes/hsr_isaac_vision"
+        }
+      ]
+    },
+    {
+      "text": "Dockerfile: https://github.com/robocanes/wrs2020-robocup-challenge .",
+      "links": [
+        {
+          "text": "https://github.com/robocanes/wrs2020-robocup-challenge",
+          "url": "https://github.com/robocanes/wrs2020-robocup-challenge"
+        }
+      ]
+    }
+  ],
+  "team": [
+    {
+      "name": "Katarzyna Pasternak",
+      "role": "Human–robot interaction",
+      "image": "kasia.jpg",
+      "bio": [
+        "Katarzyna Pasternak is pursuing a doctoral degree at the University of Miami. Her research interests are human-robot interaction and collaboration, autonomous robotic systems, and artificial intelligence. She joined RoboCanes lab in 2019, and participated in the RoboCup@Home Domestic Standard Platform League since 2021. She has served as a Technical Committee member for the @Home League since 2021, and Executive Committee member since 2024. In 2023, she has received Silvia Coradeschi RoboCup Award for a young female student with distinguished research."
+      ]
+    },
+    {
+      "name": "Julio Ojalvo",
+      "role": "Computer vision & synthetic data",
+      "image": "img_9965.jpg",
+      "bio": [
+        "Julio Ojalvo is currently pursuing a PhD degree at the University of Miami Computer Science Department. He joined the RoboCanes lab in 2022 and focuses his research on synthetic data generation for object detection in mobile robotics. His work centers on developing high-quality simulation pipelines that generate diverse, realistic training data to strengthen perception models and reduce reliance on costly real-world data collection. By exploring techniques such as advanced compositing, domain randomization, and physically informed rendering, he aims to improve the robustness and generalizability of object detection systems operating in complex, dynamic environments.",
+        "Julio’s broader research interests span computer vision, robot autonomy, and the challenges of bridging the sim-to-real gap. He is particularly motivated by the problem of how mobile robots can reliably perceive and interpret the world using limited onboard resources. Through his efforts, he contributes to the lab’s mission of creating scalable, data-driven approaches for next-generation autonomous platforms."
+      ]
+    },
+    {
+      "name": "Simon Jaimes",
+      "role": "Machine learning & segmentation",
+      "image": "77fa5dd6-e9da-4763-b742-9b5f7c84abbe.jpg",
+      "bio": [
+        "Simon Jaimes is a senior at the Computer Science dep at the University of Miami. His interests include machine learning and computer/robotic vision. Since joining RoboCanes in 2025, Simon has focused on implementation of segmentation models to extend existing pipeline ."
+      ]
+    },
+    {
+      "name": "Christopher Duarte",
+      "role": "Navigation & simulation",
+      "image": null,
+      "bio": [
+        "Christopher Duarte is a doctoral student at the Computer Science department at the University of Miami. His research interests lie in autonomous navigation and localization, robotic simulation and human-robot interaction. He has joined RoboCanes lab in 2022 and has participated in RoboCup 2024 in Eindhoven, Netherlands."
+      ]
+    },
+    {
+      "name": "Shengxin (Anthony) Luo",
+      "role": "Motion planning",
+      "image": "tony.jpg",
+      "bio": [
+        "Shengxin (Anthony) Luo is a Ph. D. student and Dean's Fellow at the University of Miami Computer Science department, where he has been since 2016 as an undergraduate student. He has extensive knowledge in mathematics and has been awarded both Departmental Honor of Mathematics and Outstanding Senior in Mathematics from the Math department at UM. He has been a researcher in the RoboCanes lab since 2019, and his current research tasks are to program autonomous robots to perform complex and stable motion planning by utilizing concepts from algebraic and differential geometry. He participated in RoboCup Sydney DSPL league competition and is the designated team leader for the upcoming RoboCup 2021. He was also involved in several publications by the RoboCanes research group."
+      ]
+    },
+    {
+      "name": "Ubbo Visser",
+      "role": "RoboCanes faculty lead",
+      "image": "img_4685-2.jpg",
+      "bio": [
+        "Ubbo Visser is a computer science faculty and participated in the RoboCup community in various functions and teams since 2000. He started with the Soccer Simulation League (2D, 3D). He then founded more teams from the Bremen University in Germany (together with Thomas Roefer): The SSL team B-Smart and the German Team in the 4LL (also together with H.-D. Burkhard, Humboldt University Berlin). Since 2008, he works at the University of Miami where he founded the RoboCanes team. The team started with the 3D Soccer Simulation League and then moved to the SPL. The team is part of the @Home league (DSPL/HSR) community since 2018. He has taken an active role in the RoboCup community as member of TC, OC, Exec, and as a Trustee from 2007-2012 and 2018-present. He was Vice-President of RoboCup from 2018-2019. He co-organized RoboCup 2006 in Bremen."
+      ]
+    },
+    {
+      "name": "Christine Lisetti",
+      "role": "VISAGE research collaborator",
+      "image": "img_4661.jpg",
+      "bio": [
+        "Christine Lisetti 's long-term research goal is to create digital and engaging socially intelligent agents that can interact naturally with humans via expressive multi-modalities in a variety of contexts involving socio-emotional content (e.g. empathetic health coach, social companion, cyber-therapy, intelligent tutoring system, serious/educational game). Her research therefore lies at the intersection of human-computer interaction, affective computing (she co-founded the IEEE Transactions on Affective Computing), artificial intelligence, emotion and personality theories, social communication, and of disciplines providing the socio-emotional content where VISAGEs can be particularly helpful (e.g. healthcare, education)."
+      ]
+    }
+  ]
+}

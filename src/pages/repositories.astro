@@ -1,0 +1,82 @@
+---
+import Layout from "../layouts/Layout.astro";
+import PageHeading from "../components/PageHeading.astro";
+import Icon from "../components/Icon.astro";
+import content from "../data/content.json";
+const repos = [
+  {
+    label: "Perception & simulation",
+    title: "HSR Isaac Vision",
+    description:
+      "Synthetic data generation for object detection, including the work behind YCB@Home. Explore our Isaac-based robot vision pipeline.",
+    link: "https://github.com/robocanes/hsr_isaac_vision",
+    action: "View repository",
+  },
+  {
+    label: "Robot software",
+    title: "WRS / RoboCup Challenge",
+    description:
+      "Our HSR challenge software and Dockerfile, shared as a deploy-ready research environment from the 2021 program.",
+    link: "https://github.com/robocanes/wrs2020-robocup-challenge",
+    action: "View repository",
+  },
+  {
+    label: "Reinforcement learning",
+    title: "RLLib++",
+    description:
+      "A C++ library for predicting, controlling, and representing learnable knowledge using on-policy and off-policy reinforcement learning.",
+    link: "https://github.com/samindaa/RLLib",
+    action: "View repository",
+  },
+  {
+    label: "Socially intelligent agents",
+    title: "HapFACS",
+    description:
+      "Open-source software and an API for generating facial action coding system (FACS) expressions for embodied conversational agents.",
+    link: "https://ascl.cis.fiu.edu/hapfacs-open-source-softwareapi-download.html",
+    action: "Explore project",
+  },
+];
+---
+
+<Layout title="Open-source code" active="Code">
+  <PageHeading
+    eyebrow="Open research"
+    title="Built to be built upon."
+    description="Software, datasets, and tools shared with the robotics and affective computing communities."
+  />
+  <div class="container page-content">
+    <div class="repo-grid">
+      {
+        repos.map((repo) => (
+          <article class="repo-card">
+            <>
+              <Icon name="code" size={28} />
+              <span class="small-label">{repo.label}</span>
+              <h2>{repo.title}</h2>
+              <p>{repo.description}</p>
+              <a class="text-link" href={repo.link}>
+                {repo.action}
+              </a>
+            </>
+          </article>
+        ))
+      }
+    </div><details class="reference-list">
+      <summary>Related publications & references</summary><ol>
+        {
+          content.repositoryReferences.map((ref) => (
+            <li>
+              {ref.text}
+              {ref.links.map((link) => (
+                <div>
+                  <a href={link.url}>{link.text}</a>
+                </div>
+              ))}
+            </li>
+          ))
+        }
+      </ol>
+    </details>
+  </div>
+</Layout>

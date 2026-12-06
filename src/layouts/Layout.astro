@@ -1,0 +1,129 @@
+---
+import "../styles/global.css";
+import Icon from "../components/Icon.astro";
+import { url } from "../lib/paths";
+interface Props {
+  title?: string;
+  description?: string;
+  active?: string;
+}
+const {
+  title,
+  description = "RoboCanes at the University of Miami. Research, people, and qualification material for RoboCup@Home.",
+  active = "Home",
+} = Astro.props;
+const navigation = [
+  ["Home", ""],
+  ["Team", "teams.html"],
+  ["Research", "schedule.html"],
+  ["Publications", "live-stream.html"],
+  ["Videos", "venue.html"],
+  ["Code", "repositories.html"],
+  ["Results", "participants.html"],
+];
+const pageTitle = `${title ? `${title} · ` : ""}RoboCanes @Home · University of Miami`;
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content={description} />
+    <meta name="theme-color" content="#005030" />
+    <meta
+      property="og:title"
+      content={`${title ? `${title} · ` : ""}RoboCanes @Home`}
+    />
+    <meta property="og:description" content={description} />
+    <meta property="og:type" content="website" />
+    <link rel="icon" type="image/svg+xml" href={url("favicon.svg")} />
+    <title>{pageTitle}</title>
+  </head>
+
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <div class="university-bar">
+      <div class="container university-inner">
+        <a href="https://www.cs.miami.edu/"
+          >University of Miami <span> / Computer Science</span></a
+        ><span>Coral Gables, Florida</span>
+      </div>
+    </div>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href={url()} aria-label="RoboCanes home">
+          <img
+            src={url("assets/logo.png")}
+            width="80"
+            height="40"
+            alt="RoboCup and University of Miami"
+          />
+          <span class="brand-name">RoboCanes<span>RoboCup@Home</span></span>
+        </a>
+        <nav class="desktop-nav" aria-label="Main navigation">
+          {
+            navigation.map(([label, path]) => (
+              <a
+                class:list={{ active: active === label }}
+                aria-current={active === label ? "page" : undefined}
+                href={url(path)}
+              >
+                {label}
+              </a>
+            ))
+          }
+        </nav>
+        <a
+          class="search-link"
+          href={url("suchergebnisse.html")}
+          aria-label="Search site"><Icon name="search" size={20} /></a
+        >
+        <details class="mobile-menu">
+          <summary><span>Menu</span><Icon name="menu" size={21} /></summary>
+          <nav aria-label="Mobile navigation">
+            {
+              navigation.map(([label, path]) => (
+                <a
+                  aria-current={active === label ? "page" : undefined}
+                  href={url(path)}
+                >
+                  {label}
+                </a>
+              ))
+            }
+            <a href={url("suchergebnisse.html")}>Search</a>
+          </nav>
+        </details>
+      </div>
+    </header>
+    <main id="main"><slot /></main>
+    <footer class="site-footer">
+      <div class="container footer-top">
+        <div>
+          <a class="footer-brand" href={url()}>RoboCanes<span>@Home</span></a><p
+          >
+            Robotics research at the University of Miami.<br />Building,
+            learning, and competing since 2010.
+          </p>
+        </div>
+        <div class="footer-links">
+          <span class="footer-label">Explore</span><a href={url("teams.html")}
+            >Our team</a
+          ><a href={url("schedule.html")}>Our research</a><a
+            href={url("venue.html")}>Qualification videos</a>
+        </div>
+        <div class="footer-links">
+          <span class="footer-label">Connect</span><a
+            href="https://github.com/robocanes">RoboCanes on GitHub</a
+          ><a href="https://www.cs.miami.edu/home/visser/">Dr. Ubbo Visser</a><a
+            href="https://www.cs.miami.edu/">UM Computer Science</a>
+        </div>
+      </div>
+      <div class="container footer-bottom">
+        <span>© {new Date().getFullYear()} RoboCanes · University of Miami</span
+        ><span>RoboCup@Home · Qualification material</span>
+      </div>
+    </footer>
+  </body>
+</html>

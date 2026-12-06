@@ -1,0 +1,17 @@
+---
+import Layout from "../layouts/Layout.astro";
+import { url } from "../lib/paths";
+---
+
+<Layout title="Page not found"
+  ><div class="container not-found">
+    <p class="eyebrow">Page not found</p><h1>A little off course.</h1><p>
+      The page you’re looking for may have moved. You can head home or search
+      the site.
+    </p><div class="button-row">
+      <a class="button button-primary" href={url()}>Back to RoboCanes</a><a
+        class="button button-outline"
+        href={url("suchergebnisse.html")}>Search the site</a>
+    </div>
+  </div></Layout
+>

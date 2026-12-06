@@ -1,0 +1,84 @@
+---
+import Layout from "../layouts/Layout.astro";
+import PageHeading from "../components/PageHeading.astro";
+const achievements = [
+  { date: "2025", title: "Third place", detail: "RoboCup 2025" },
+  {
+    date: "2021–24",
+    title: "RoboCup@Home · Stage II",
+    detail: "2021 (simulation), 2022, 2023, and 2024",
+  },
+  { date: "2018", title: "Finalist", detail: "World Robot Summit" },
+  { date: "2017", title: "Semifinalist", detail: "RoboCup World Cup" },
+  { date: "2015", title: "Winner", detail: "US Open" },
+  {
+    date: "2014",
+    title: "Finalist & third place",
+    detail: "Finalist: World Cup Brazil and US Open. Third place: Asian Open.",
+  },
+  { date: "2012", title: "Finalist", detail: "World Cup Mexico and Iran Open" },
+  {
+    date: "2011",
+    title: "Winner & finalist",
+    detail: "Winner: German Open. Finalist: Iran Open.",
+  },
+  {
+    date: "2010–15",
+    title: "World Cup quarterfinals",
+    detail: "2010, 2011, 2013, and 2015",
+  },
+];
+---
+
+<Layout title="RoboCup history" active="Results">
+  <PageHeading
+    eyebrow="A history of showing up"
+    title="Learning through competition."
+    description="RoboCanes has been part of RoboCup since 2010, competing across robot soccer, simulation, and domestic service robotics."
+  />
+  <div class="container page-content results-grid">
+    <section aria-label="Competition achievements">
+      {
+        achievements.map((a) => (
+          <article class="achievement-row">
+            <>
+              <h2>{a.date}</h2>
+              <div>
+                <>
+                  <h3>{a.title}</h3>
+                  <p>{a.detail}</p>
+                </>
+              </div>
+            </>
+          </article>
+        ))
+      }
+    </section><aside>
+      <div class="history-note">
+        <h2>Roots in the RoboCup community</h2><p>
+          Led by Dr. Ubbo Visser, RoboCanes has competed in the Standard
+          Platform League, 3D Soccer Simulation League, and Domestic Standard
+          Platform League.
+        </p><p>
+          Before founding RoboCanes, Dr. Visser founded or co-founded Virtual
+          Werder, the German Team, and B-SMART at the University of Bremen. The
+          German Team won the 2004 World Cup.
+        </p><p>
+          Our research spans learnable knowledge representation, biped walking,
+          multi-agent cooperation, localization, optimization, reinforcement
+          learning, and computer vision.
+        </p>
+      </div><section class="committee">
+        <h2>Serving the community</h2><p>
+          <strong>Katarzyna Pasternak</strong><br />@Home Organizing & Technical
+          Committees, 2021–2024; Executive Committee from 2024.
+        </p><p>
+          <strong>Shengxin (Anthony) Luo</strong><br />@Home Organizing
+          Committee, 2019–2021.
+        </p><p>
+          <strong>Pedro Pena</strong><br />@Home Technical Committee, 2019–2021.
+        </p>
+      </section>
+    </aside>
+  </div>
+</Layout>

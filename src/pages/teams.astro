@@ -1,0 +1,78 @@
+---
+import Layout from "../layouts/Layout.astro";
+import PageHeading from "../components/PageHeading.astro";
+import content from "../data/content.json";
+import { url } from "../lib/paths";
+const alumni = [
+  "Pedro Pena",
+  "Joseph Masterjohn",
+  "Lloyd Beaufils",
+  "Chloe Arluck",
+  "Michael Davis",
+  "Zishi Wu",
+  "Philip MacKenna",
+  "Rahul Dass",
+];
+---
+
+<Layout title="Our team" active="Team">
+  <PageHeading
+    eyebrow="The people behind the robots"
+    title="Meet RoboCanes."
+    description="Researchers, students, and collaborators working across robot autonomy, computer vision, and human–robot interaction."
+  />
+  <div class="container page-content">
+    <p class="content-intro">
+      Founded at the University of Miami in January 2010 under Dr. Ubbo Visser,
+      RoboCanes has grown from robot soccer into service robotics. Our @Home
+      research builds on years of collaboration with Dr. Christine Lisetti and
+      FIU’s VISAGE lab.
+    </p>
+    <div class="team-grid">
+      {
+        content.team.map((person) => (
+          <article class="person">
+            {person.image ? (
+              <img
+                class="person-photo"
+                src={url(`media/images/${person.image}`)}
+                alt={person.name}
+                width="450"
+                height="450"
+                loading="lazy"
+              />
+            ) : (
+              <div class="person-photo person-placeholder" aria-hidden="true">
+                CD
+              </div>
+            )}
+            <>
+              <h2>{person.name}</h2>
+              <p class="role">{person.role}</p>
+            </>
+            <details>
+              <summary>Research & biography</summary>
+              {person.bio.map((p) => (
+                <p>{p}</p>
+              ))}
+            </details>
+          </article>
+        ))
+      }
+    </div>
+    <section class="team-alumni">
+      <h2>Former HSR team members</h2><ul class="name-list">
+        {alumni.map((name) => <li>{name}</li>)}
+      </ul>
+    </section>
+    <figure class="team-history-photo">
+      <img
+        src={url("media/images/de284a5e509c46858da6d49414779c9d-large.png")}
+        width="890"
+        height="350"
+        loading="lazy"
+        alt="RoboCanes team members on the University of Miami campus"
+      /><figcaption>From the archive: RoboCanes, 2018–2020.</figcaption>
+    </figure>
+  </div>
+</Layout>
