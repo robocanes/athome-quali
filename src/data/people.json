@@ -29,6 +29,13 @@
     ]
   },
   {
+    "name": "Dewan Tauhid Rahman",
+    "photo": "tauhid.jpeg",
+    "paragraphs": [
+      "Dewan Tauhid Rahman is a doctoral student in the Department of Computer Science at the University of Miami. His research interests include humanoid robotics, autonomous mobile manipulation, robot learning, and sim-to-real transfer. His current work at the RoboCanes lab focuses on developing control architectures, simulation frameworks, and perception-driven autonomous manipulation systems for the Fourier GR-2 humanoid robot."
+    ]
+  },
+  {
     "name": "Ubbo Visser",
     "photo": "img_4685-2.webp",
     "paragraphs": [
