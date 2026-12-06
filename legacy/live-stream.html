@@ -1,0 +1,184 @@
+<!DOCTYPE html> <html prefix="og: https://ogp.me/ns#" class="no-js responsivelayout" lang="de" data-zpdebug="false" data-ptr="" data-pagename="Publications"> <head> <meta http-equiv="content-type" content="text/html; charset=utf-8"> <meta name="viewport" content="width=device-width, initial-scale=1.0"> <meta name="description" content=""> <meta name="keywords" content=""> <meta name="generator" content="Zeta Producer 17.0.2.0, ZP17F, 24.06.2025 04:13:44"> <meta name="robots" content="index, follow"> <title>Publications</title> <meta property="og:type" content="website"> <meta property="og:title" content="Publications"> <meta property="og:description" content=""> <meta property="og:url" content="http://www.cs.miami.edu/~visser/athome-quali/live-stream.html"> <meta property="twitter:card" content="summary_large_image"> <meta property="twitter:title" content="Publications"> <meta property="twitter:description" content=""> <script>
+		document.documentElement.className = document.documentElement.className.replace(/no-js/g, 'js');
+	</script> <link rel="stylesheet" href="assets/bundle.css?v=639063686732461732"> <script src="assets/bundle.js?v=639063686732493201"></script> <link rel="canonical" href="http://www.cs.miami.edu/~visser/athome-quali/live-stream.html"> <link rel="preload" href="assets/fonts/fontawesome-webfont.woff2?v=4.7.0" as="font" type="font/woff2" crossorigin> <style>@media(prefers-reduced-motion:no-preference){@view-transition{navigation:auto;}::view-transition-group(root){animation: none;}}</style> <link class="zpfaviconmeta" rel="shortcut icon" type="image/x-icon" href="assets/favicon-16x16.png?v=2021070601"> </head> <body data-pageid="484" id="clean-style-responsive"> <a href="#zpMainContent" class="zp-skiplink">Zum Hauptinhalt springen</a> <a id="top"></a> <div id="wrapper"> <div id="framebox"> <div id="topline" role="banner"> <div id="webdescription"> <div id="logo"> <a href="index.html"><img src="assets/logo.png" width="96" height="48" alt="index.html"></a> </div> <div id="webtext"> <div id="webname"><a href="index.html">RoboCup@Home</a></div> <div id="slogan">Qualification material</div> </div> <div class="clearx"></div> </div> <div id="search" class="desktop"> <script>
+		function getParameterByNamesearchform(name) {
+			name = name.replace(/[\[]/, "\\\[").replace(/[\]]/, "\\\]");
+			var regexS = "[\\?&]" + name + "=([^&#]*)";
+			var regex = new RegExp(regexS);
+			var results = regex.exec(window.location.search);
+			if(results == null) {
+				return "";
+			}
+			else {
+				return decodeURIComponent(results[1].replace(/\+/g, " "));
+			}
+		}
+		function encode_htmlsearchform(astring) { //helps prevent XSS e.g. when printing search strings
+			astring = typeof astring !== 'undefined' ? astring : "";
+
+			astring = astring.replace(/</g, "&lt;");
+			astring = astring.replace(/>/g, "&gt;");
+			astring = astring.replace(/"/g, "&quo" + "t;");
+			astring = astring.replace(/'/g, "&#x27;");
+			astring = astring.replace(/\//g, "&#x2F;");
+			astring = astring.replace(/\[\$/g, "");
+			astring = astring.replace(/\$\]/g, "");
+
+			return astring;
+		}
+		function searchsearchform() {
+			var formId = "searchform";
+			if (document.getElementById(formId).q.value == 'Search term') {
+				return false;
+			}
+			else if ($z.trim(document.getElementById(formId).q.value).length === 0) {
+				alert("Please enter a search term");
+				return false;
+			}
+			else{
+				return;
+			}
+		}
+	</script> <form id="searchform" name="searchengine1" role="search" onsubmit="return searchsearchform()" action="suchergebnisse.html" method="get" class="zpsearchform"> <input id="searchfield" class="zpsearchfield typetext" type="text" name="q" title="Suche" placeholder="Search term" aria-label="Suchbegriff"> <input id="searchbutton" class="zpsearchbutton" type="image" name="submit" src="assets/stock-images/magnifier.png" alt="Search" title="Suchen" aria-label="Suchen"> </form> <script>
+	$(document).ready(function(){
+		// set form field value to searchstring
+		var tmpSearchstring = getParameterByNamesearchform("q");
+		if ( tmpSearchstring ){
+			// fill layout searchfield with searchsting
+			document.getElementById("searchform").q.value = tmpSearchstring;
+			// fill search page searchfield with searchsting
+			document.getElementById("zpsearchengine").q2.value = tmpSearchstring;
+			// focus search page searchfield
+			document.getElementById("zpsearchengine").q2.focus();
+		}
+	});
+	</script> </div> <div class="clearx"></div> </div> <div id="navbar"> <a href="#" id="mobilenavtoggle" class="tabletonly" aria-label="Menü ein-/ausblenden">Menü</a> <div id="msearch" class="mobile"> <script>
+		function getParameterByNamemsearchform(name) {
+			name = name.replace(/[\[]/, "\\\[").replace(/[\]]/, "\\\]");
+			var regexS = "[\\?&]" + name + "=([^&#]*)";
+			var regex = new RegExp(regexS);
+			var results = regex.exec(window.location.search);
+			if(results == null) {
+				return "";
+			}
+			else {
+				return decodeURIComponent(results[1].replace(/\+/g, " "));
+			}
+		}
+		function encode_htmlmsearchform(astring) { //helps prevent XSS e.g. when printing search strings
+			astring = typeof astring !== 'undefined' ? astring : "";
+
+			astring = astring.replace(/</g, "&lt;");
+			astring = astring.replace(/>/g, "&gt;");
+			astring = astring.replace(/"/g, "&quo" + "t;");
+			astring = astring.replace(/'/g, "&#x27;");
+			astring = astring.replace(/\//g, "&#x2F;");
+			astring = astring.replace(/\[\$/g, "");
+			astring = astring.replace(/\$\]/g, "");
+
+			return astring;
+		}
+		function searchmsearchform() {
+			var formId = "msearchform";
+			if (document.getElementById(formId).q.value == 'Search term') {
+				return false;
+			}
+			else if ($z.trim(document.getElementById(formId).q.value).length === 0) {
+				alert("Please enter a search term");
+				return false;
+			}
+			else{
+				return;
+			}
+		}
+	</script> <form id="msearchform" name="searchengine1" role="search" onsubmit="return searchmsearchform()" action="suchergebnisse.html" method="get" class="zpsearchform"> <input id="msearchfield" class="zpsearchfield typetext" type="text" name="q" title="Suche" placeholder="Search term" aria-label="Suchbegriff"> <input id="msearchbutton" class="zpsearchbutton" type="image" name="submit" src="assets/stock-images/magnifier.png" alt="Search" title="Suchen" aria-label="Suchen"> </form> <script>
+	$(document).ready(function(){
+		// set form field value to searchstring
+		var tmpSearchstring = getParameterByNamemsearchform("q");
+		if ( tmpSearchstring ){
+			// fill layout searchfield with searchsting
+			document.getElementById("msearchform").q.value = tmpSearchstring;
+			// fill search page searchfield with searchsting
+			document.getElementById("zpsearchengine").q2.value = tmpSearchstring;
+			// focus search page searchfield
+			document.getElementById("zpsearchengine").q2.focus();
+		}
+	});
+	</script> </div> <ul class="zpmarkactive default mainmenu touchhovermenu clickhovermenu out" data-breakpointmobilemenu="768" role="menu"><li class="zpnodefaults dropdown" role="menuitem"><a href="index.html" data-isredirected="false">Home</a></li><li class="zpnodefaults dropdown" role="menuitem"><a href="teams.html" data-isredirected="false">Team</a></li><li class="zpnodefaults dropdown" role="menuitem"><a href="schedule.html" data-isredirected="false">Description</a></li><li class="zpnodefaults dropdown" role="menuitem"><a class="active" href="live-stream.html" data-isredirected="false">Publications</a></li><li class="zpnodefaults dropdown" role="menuitem"><a href="venue.html" data-isredirected="false">Videos</a></li><li class="zpnodefaults dropdown" role="menuitem"><a href="repositories.html" data-isredirected="false">Repositories</a></li><li class="zpnodefaults dropdown" role="menuitem"><a href="participants.html" data-isredirected="false">Participations</a></li></ul> <script>
+	$z(document).ready(function(){	
+		// run only (in output), if above script loaded/executed and thus defined zp_navmenu
+		// disable JS cached menu for now
+		if ( typeof(DISABLEDFORNOW_zp_navmenu) !== "undefined" && "false" !== 'true' ){
+			function markActiveInMenu(menuString, zproot=""){
+				var $menuString = $z('<div/>').html(menuString); // converts menuString into a jQuery object
+				var zproot = $menuString.find('ul.zpmarkactive').attr('data-zproot') || "";
+				if ( zproot !== "" ){
+					zproot = new URL(zproot).pathname;
+					// add trailing slash to url, only if it is missing (important if site isn't published into web-root)
+					if (zproot.substr(-1) !== '/'){
+						 zproot += '/';
+					}
+				}
+				
+				var ptr = $z("html").attr("data-ptr") || "";
+				var urlOfCurrentPage = document.location.pathname.replace("/external-preview/", "");
+				// if current page is empty because user just typed in domain into the browser-location or no filename is given (i.e. only a diretory) , get it from the canonical
+				if ( urlOfCurrentPage == "" || urlOfCurrentPage.substr(-1) == "/" ){
+					if ( $z('link[rel="canonical"]').attr("href") ){
+						// get filename out of canonical href
+						urlOfCurrentPage = new URL($z('link[rel="canonical"]').attr("href")).pathname; 
+					}
+					else{
+						// assume index.html as a fallback if no canonical exists
+						urlOfCurrentPage = "index.html";
+					}
+				}
+				// replace zproot in case project is published to a subfolder
+				urlOfCurrentPage = urlOfCurrentPage.replace(zproot, "");
+				
+				var searchPattern = 'href="' + urlOfCurrentPage + '" data-isredirected="false"' ;
+				// set regex and escape some special chars which are used for regex syntax
+				var re = new RegExp(escapeRegExp(searchPattern),"gi");
+				//debug.log(`urlOfCurrentPage: ${urlOfCurrentPage}  zproot: ${zproot}  menuString: ${menuString}`);
+				menuString = menuString.replace(re, 'class="active" ' + searchPattern);	
+				//debug.log(`menuString replaced: ${menuString}`)
+				// prefix urls (not beginning with *:// or // with path to root, so nested pages work
+				menuString = menuString.replace(/href="(?!\w*:\/\/|\/\/)/gi, "href=\"" + ptr);	
+				
+				return menuString;
+			}
+			function escapeRegExp(str) {
+				return str.replace(/([.*+?^!:${}()|\[\]\/\\])/g, "\\$1");
+			}
+			$z('ul.zpmarkactive').replaceWith(markActiveInMenu(zp_navmenu));
+			$z('ul.zpmarkactive li:has(a.active)').addClass('active');	
+			$z('ul.zpmarkactive').removeClass("zpmarkactive");
+		}
+		else{
+			// we find the active page's a-tag and then walk upwards the dom marking the respective parent li as active/open
+			$z('ul.zpmarkactive.default li a.active').parents('li').each(function(index){
+				var that = this;
+				// do not add open class to immediate parent li
+				if ( index > 0 ){
+					$z(that).addClass('open');
+				}
+				$z(that).addClass('active');
+				//$z(that).find('> a').addClass('active');
+			});
+			$z("ul.zpmarkactive.default").removeClass("zpmarkactive");
+		}		
+	});
+</script> <div class="clearfix"></div> </div> <div id="contentbox"> <div id="content"> <div id="zpMainContent" role="main" class="zparea zpgrid " data-numcolumns="" data-areaname="Standard" data-pageid="484"> <div id="container_41" class="zpContainer first last " data-zpeleel="container" data-zpleid="41"> <div class="zpRow standard " data-row-id="94"> <div class="zpColumn odd zpColumnWidth1 c12 first last" style="" data-column-id="108"> <div class="zpColumnItem"> <div id="a1415" data-article-id="1415" data-zpleid="1415" class="articlearea zpwText"> <div><strong>Co-organized RoboCup Workshops at ICRA/IROS&nbsp;conferences:</strong><br></div><ol><li>Pasternak, K., Ferrein, A., Jacoff, A., Leonetti, M., Saidi, K., Schwertfeger, S., Ka-Man Sheh, R., Virts, A.M.. “<em>Shared Challenges in Human-Centered and Resilient Robotic Autonomy</em>”, The 2026 IEEE International Conference on Robotics and Automation (ICRA 2026). Workshop.</li><li>Pasternak, K., Hart, J., Leonetti, M., Sugiura, K., Visser, U., Wachsmuth, S.. “<em>Enhancing Service Robots for Future Homes: Insights and Learnings</em>”, The 2024 IEEE International Conference on Robotics and Automation (ICRA 2024). Forum.</li><li>Pasternak, K., Hart, J., Leonetti, M., Sugiura, K., Visser, U., Wachsmuth, S.. “<em>Benchmarking Autonomous Service Robotics in Real Life</em>”. The 2024 IEEE/RSJ International Conference on Intelligent Robots and Systems&nbsp;(IROS2024). Workshop.</li></ol><p><br></p><p><strong>Publications:</strong><br></p><ol><li><p>Pasternak, K., Foronda, C., Downs, C., Visser, U. (2026). Social Robots for Pediatric Asthma Education: A Pilot Study. ICSR + AI 2025. Lecture Notes in Computer Science(), vol 16131. Springer, Singapore. <a href="https://www.cs.miami.edu/home/visser/tmp/hsr/Kasia-ICSR25.pdf">link</a></p></li><li><p>Ojalvo, J. , Duarte, C., Luo, S., Pasternak, K., Visser, U. (2026). YCB@Home: A Large Scale Synthetic Object Detection Dataset for RoboCup @Home League. In Robot World Cup 2025 (pp. ). Cham: Springer International Publishing. <a href="https://www.cs.miami.edu/home/visser/tmp/hsr/Julio-RoboCup2025.pdf">link</a><br></p></li><li><p>Duarte, C., Luo, S., Ojalvo, J., Pasternak, K., &amp; Visser, U. (2025). A Quantitative Comparison of Vision Performance for the HSR: Gazebo vs. Isaac Simulator. In Robot World Cup 2024 (pp. 339-350). Cham: Springer International Publishing. <a href="https://link.springer.com/chapter/10.1007/978-3-031-85859-8_29">link</a><br></p></li><li><p>Pasternak, K., Duarte, C., Ojalvo, J., Lisetti, C., &amp; Visser, U. (2024). 3D Multimodal Socially Interactive Robot with ChatGPT Active Listening. In Robot World Cup 2023 (pp. 42-53). Cham: Springer Nature Switzerland. <a href="https://link.springer.com/chapter/10.1007/978-3-031-55015-7_4">link</a></p></li><li><p>Pasternak, K., Wu, Z., Visser, U., &amp; Lisetti, C. (2022). Towards Building Rapport with a Human Support Robot. In Robot World Cup 2021 (pp. 214-225). Cham: Springer International Publishing. <a href="https://visage.cs.fiu.edu/wp-content/uploads/sites/75/2021/06/Pasternak-HSR-eEVA-rapport-RoboCup-2021.pdf">link</a><br></p></li><li><p>Pasternak, K., Wu, Z., Visser, U., &amp; Lisetti, C. (2021). Let's be friends! A Rapport-Building 3D Embodied Conversational Agent for the Human Support Robot. nHRI workshop at HRI ’21. arXiv preprint&nbsp;<a href="https://arxiv.org/abs/2103.04498">arXiv:2103.04498</a>.&nbsp;<br></p></li><li><p>Pasternak, K. (2021). Reflective Embodied Conversational Agent for Human Support Robot in Rapport Building-Pilot Study (Master's thesis, University of Miami). <a href="https://scholarship.miami.edu/esploro/outputs/graduate/Reflective-Embodied-Conversational-Agent-for-Human/991031577988502976">link</a><br></p></li><li><p>Pedro Peña and Ubbo Visser (2020). ITP: Inverse Trajectory Planning for &nbsp;Human Pose Prediction. <em>Künstliche Intelligenz&nbsp;</em>, &nbsp;34(2), pp. 209-225, June 2020, DOI: <a href="https://doi.org/10.1007/s13218-020-00658-7">https://doi.org/10.1007/s13218-020-00658-7</a></p></li><li><p>Pedro Peña and Ubbo Visser (2020). <a href="https://2019.robocup.org/downloads/program/PenaVisser2019.pdf">Adaptive &nbsp;Walk-Kick on a Bipedal Robot</a>. In Stefan Chalup et al., editor, RoboCup &nbsp;2019: Robot Soccer World Cup XXIII. Springer Berlin / Heidelberg, 2020. Best &nbsp;Paper Award Candidate</p></li><li><p>Rahul Dass, Nick Petersen, Ubbo Visser and Marisa Omori (2020): It’s Not &nbsp;Just Black and White: Classifying Defendant Mugshots Based on the &nbsp;Multidimensionality of Race and Ethnicity. In L. Paull and M. Brown (ed.), &nbsp;Proceedings of the 17th Computer and Robot Vision, (pp 238-245), IEEE &nbsp;Xplore, <a href="https://www.computerrobotvision.org/proceedings/pdfs/CRV2020-1ugoWdlO2rSdvYvbAocrmh/989100a238/989100a238.pdf">DOI &nbsp;10.1109/CRV50864.2020.00039</a>.&nbsp;</p></li><li><p>Pedro Pena, Christine Lisetti, Mihai Polceanu, and Ubbo Visser. eEVA: &nbsp;Real-time Web-based Affective Agents for Human-Robot Interface. In Dirk Holz, &nbsp;Katie Genter, Maarouf Saad, and Oskar von Stryk, editors, RoboCup 2018: Robot &nbsp;Soccer World Cup XXII. S(pp. 262-274), Springer Berlin / Heidelberg, 2019.</p></li><li><p>Pedro Pena, Joseph Masterjohn, and Ubbo Visser. <a href="http://www.cs.miami.edu/~visser/athome-quali/OmniKickPena2017.pdf">An &nbsp;Omni-directional Kick Engine for Humanoid Robots with Parameter &nbsp;Optimization</a>. In Hidehisa Akiyama, Oliver Obst, Claude Sammut, and Flavio &nbsp;Tonidandel, (pp. 385-397), editors,<em>&nbsp;RoboCup 2017: Robot Soccer World Cup &nbsp;XXI</em>. Springer Berlin / Heidelberg, 2018.&nbsp;</p></li><li><p>Andreas Seekircher and Ubbo Visser. <a href="https://link.springer.com/article/10.1007/s13218-016-0437-9">An Adaptive &nbsp;LIPM-based Dynamic Walk using Model Parameter Optimization on Humanoid &nbsp;Robots</a>. <em>Kuenstliche Intelligenz (KI)</em>, Special Issue RoboCup, &nbsp;30(3):1–12, July 2016.</p></li><li><p>R. Amini, C. L. Lisetti, and G. Ruiz (2015). HapFACS 3.0: <a href="http://ascl.cis.fiu.edu/uploads/1/3/4/2/13423859/aminilisetti-hapfacs-taffc-2015-final.pdf">Open-Source &nbsp;FACS-Based Facial Expression Generator for 3D speaking virtual characters</a>. &nbsp;<em>IEEE Transactions on Affective Computing</em>, Vol. 6(4), pp-348-360.</p></li><li><p>Saminda Abeyruwan, Dilip Sarkar, Faisal Sikder, and Ubbo Visser. <a href="http://ieeexplore.ieee.org/document/7460881/">Semi-Automatic Extraction &nbsp;of Training Examples from Sensor Readings for and Posture Monitoring</a>. &nbsp;<em>IEEE Sensors</em>, 16(13):5406–5415, April 2016.</p></li><li><p>Saminda Abeyruwan, Ramesh Baral, Ugan Yasavur, Christine Lisetti, and Ubbo &nbsp;Visser. <a href="https://www.aaai.org/ocs/index.php/FSS/FSS14/paper/viewFile/9122/9125">Humanoid &nbsp;Robots and Spoken Dialog Systems for Brief Health Interventions</a>. In Sonia &nbsp;Chernova, Kris Hauser, Chad Jenkins, Maja Mataríc, Andrea Thomaz, and Manuela &nbsp;Veloso, editors, AAAI Fall Symposium, AI-HRI Workshop, AAAI Fall Symposium &nbsp;Series, pages 2–4. AAAI press, 2014.</p></li></ol> </div> </div> </div> </div> </div> </div> <div class="clearx"></div> </div> <div class="clearx"></div> </div> <div id="footer" role="contentinfo" class="clearfix"> <div id="xmenu" class=""> <a class="xmenulink" href="index.html">Home</a> </div> <div id="footerinfo"> © RoboCanes DSPL 2022 Qualification material - <a href="https://www.zeta-producer.com/de/index.html" target="_blank" class="zp" rel="sponsored nofollow">Erstellt mit dem Website-Baukasten Zeta Producer</a> </div> </div> </div> </div> <script>
+	$z(document).ready(function () {
+		// switches the Mobile Navigation-Menu on/off, when "Menu" link is clicked.
+		$z("a#mobilenavtoggle").on("click", function(e){
+			e.preventDefault();
+			$z("#navbar, #navbar ul.mainmenu").toggleClass("on");
+		});
+	});
+</script> 
+<!--
+* Layout: Clean Style Responsive
+* $Id: default.html 2024-09-09 12:39:44 +0200 Stefan S  e030a45e50af540872e280ce2a91b2309f85199c $
+-->
+ </body> </html>

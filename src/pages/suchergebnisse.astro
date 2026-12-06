@@ -1,160 +1,49 @@
 ---
-import Layout from "../layouts/Layout.astro";
-import PageHeading from "../components/PageHeading.astro";
-import Icon from "../components/Icon.astro";
-import content from "../data/content.json";
-import { videoGroups } from "../data/videos";
-import { url } from "../lib/paths";
-import { personId } from "../lib/team";
-const pages = [
-  {
-    title: "RoboCanes @Home",
-    category: "Page",
-    description:
-      "University of Miami robotics. Fourier GR-2, Open Platform League, and RoboCup 2027 qualification.",
-    path: "",
-  },
-  {
-    title: "Meet the team",
-    category: "Page",
-    description:
-      "RoboCanes researchers, students, faculty, and VISAGE collaborators.",
-    path: "teams.html",
-  },
-  {
-    title: "Our research",
-    category: "Page",
-    description:
-      "Autonomous navigation, localization, manipulation, computer vision, human–robot interaction, and Toyota HSR research.",
-    path: "schedule.html",
-  },
-  {
-    title: "Publications",
-    category: "Page",
-    description: "Research papers, RoboCup workshops, and conference forums.",
-    path: "live-stream.html",
-  },
-  {
-    title: "Qualification & research videos",
-    category: "Page",
-    description:
-      "Qualification footage, HSR demonstrations, and human–robot interaction videos.",
-    path: "venue.html",
-  },
-  {
-    title: "Open-source code",
-    category: "Page",
-    description:
-      "HSR Isaac Vision, YCB@Home, RLLib++, HapFACS, and challenge software.",
-    path: "repositories.html",
-  },
-  {
-    title: "RoboCup history",
-    category: "Page",
-    description:
-      "RoboCanes achievements, participations, and committee service since 2010.",
-    path: "participants.html",
-  },
-];
-const entries = [
-  ...pages,
-  ...content.team.map((p) => ({
-    title: p.name,
-    category: "Team",
-    description: `${p.role}. ${p.bio.join(" ")}`,
-    path: `teams.html#${personId(p.name)}`,
-  })),
-  ...content.publications.map((p) => ({
-    title: p.text,
-    category: "Publication",
-    description: "",
-    path: "live-stream.html",
-  })),
-  ...videoGroups.flatMap((group) =>
-    group.videos.map((v) => ({
-      title: v.title,
-      category: "Video",
-      description: `${group.title} · ${v.detail}`,
-      path: `venue.html#${group.id}`,
-    })),
-  ),
-];
----
+import Interior from '../layouts/Interior.astro';
+import { sections } from '../data/sections';
+import Icon from '../components/Icon.astro';
+import { experimental_AstroContainer as AstroContainer } from 'astro/container';
+import type { AstroComponentFactory } from 'astro/runtime/server/index.js';
 
-<Layout title="Search">
-  <PageHeading
-    eyebrow="Explore the site"
-    title="Find what you’re looking for."
-    description="Search our pages, people, publications, and research videos."
-    ><div class="search-field">
-      <Icon name="search" size={20} /><label class="sr-only" for="site-search"
-        >Search the RoboCanes site</label
-      ><input
-        id="site-search"
-        type="search"
-        placeholder="Try “navigation”, “2026”, or a team member…"
-      />
-    </div></PageHeading
-  >
-  <div class="container page-content">
-    <p class="result-count" id="search-count" aria-live="polite">
-      {pages.length} pages
-    </p><div id="search-results">
-      {
-        entries.map((entry) => (
-          <a
-            class="search-item"
-            href={url(entry.path)}
-            data-category={entry.category}
-            data-search={`${entry.title} ${entry.description}`.toLocaleLowerCase()}
-            hidden={entry.category !== "Page"}
-          >
-            <h2>{entry.title}</h2>
-            {entry.description && (
-              <p>
-                {entry.description.slice(0, 240)}
-                {entry.description.length > 240 ? "…" : ""}
-              </p>
-            )}
-          </a>
-        ))
-      }
-    </div><p class="empty-state" id="search-empty" hidden>
-      No results found. Try a different title, research topic, or name.
-    </p>
-  </div>
-</Layout>
-<script>
-  const input = document.querySelector<HTMLInputElement>("#site-search");
-  const items = Array.from(
-    document.querySelectorAll<HTMLElement>(".search-item"),
-  );
-  const params = new URLSearchParams(window.location.search);
-  const update = () => {
-    const query = input?.value.trim().toLocaleLowerCase() || "";
-    const terms = query.split(/\s+/).filter(Boolean);
+const pages = import.meta.glob<{ default: AstroComponentFactory }>(['./*.astro', '!./suchergebnisse.astro']);
+const container = await AstroContainer.create();
+const entries = await Promise.all(sections.map(async section => {
+  const page = await pages['./' + section.href.replace('.html', '.astro')]();
+  const html = await container.renderToString(page.default);
+  const main = html.split('<main id="main">')[1].split('</main>')[0];
+  const text = main.replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim();
+  return { ...section, text };
+}));
+---
+<Interior href="suchergebnisse.html" title="Search the site" intro="Find team members, publications, videos, and qualification materials.">
+<form class="search-form" method="get" action="suchergebnisse.html" role="search">
+  <input type="search" name="q" aria-label="Search qualification materials" placeholder="Search qualification materials"/>
+  <button class="button primary" type="submit"><Icon name="search" size={17}/>Search</button>
+</form>
+<p class="search-status" role="status">Browse all sections.</p>
+<ul class="entries" id="results">{entries.map(entry =>
+  <li><h3><a href={entry.href}>{entry.title}</a></h3><p>{entry.summary}</p><template set:html={entry.text}/></li>
+)}</ul>
+<script is:inline>
+  const query = (new URLSearchParams(location.search).get('q') || '').trim();
+  document.querySelector('input[name="q"]').value = query;
+  if (query) {
+    const terms = query.toLowerCase().split(/\s+/);
     let count = 0;
-    items.forEach((item) => {
-      item.hidden = query
-        ? !terms.every((term) => item.dataset.search?.includes(term))
-        : item.dataset.category !== "Page";
-      if (!item.hidden) count++;
-    });
-    const counter = document.querySelector("#search-count");
-    if (counter)
-      counter.textContent = query
-        ? `${count} result${count === 1 ? "" : "s"}`
-        : `${count} pages`;
-    const empty = document.querySelector<HTMLElement>("#search-empty");
-    if (empty) empty.hidden = count !== 0;
-    const next = new URL(window.location.href);
-    if (query) next.searchParams.set("q", input?.value.trim() || "");
-    else next.searchParams.delete("q");
-    window.history.replaceState(null, "", next);
-  };
-  if (input) {
-    input.value = params.get("q") || "";
-    input.addEventListener("input", update);
-    update();
+    for (const row of document.querySelectorAll('#results li')) {
+      const text = row.querySelector('template').content.textContent;
+      const lower = text.toLowerCase();
+      row.hidden = !terms.every(term => lower.includes(term));
+      if (row.hidden) continue;
+      count++;
+      const index = lower.indexOf(terms[0]);
+      const start = Math.max(0, index - 45);
+      const end = Math.min(text.length, index + 145);
+      row.querySelector('p').textContent = (start ? '…' : '') + text.slice(start, end) + (end < text.length ? '…' : '');
+    }
+    document.querySelector('.search-status').textContent = count
+      ? count + (count === 1 ? ' result' : ' results') + ' for “' + query + '”.'
+      : 'No results for “' + query + '”. Try a different search.';
   }
 </script>
+</Interior>

@@ -1,0 +1,52 @@
+[
+  {
+    "name": "Katarzyna Pasternak",
+    "photo": "kasia.webp",
+    "paragraphs": [
+      "Katarzyna Pasternak is pursuing a doctoral degree at the University of Miami. Her research interests are human-robot interaction and collaboration, autonomous robotic systems, and artificial intelligence. She joined RoboCanes lab in 2019, and participated in the RoboCup@Home Domestic Standard Platform League since 2021. She has served as a Technical Committee member for the @Home League since 2021, and Executive Committee member since 2024. In 2023, she has received Silvia Coradeschi RoboCup Award for a young female student with distinguished research."
+    ]
+  },
+  {
+    "name": "Julio Ojalvo",
+    "photo": "img_9965.webp",
+    "paragraphs": [
+      "Julio Ojalvo is currently pursuing a PhD degree at the University of Miami Computer Science Department. He joined the RoboCanes lab in 2022 and focuses his research on synthetic data generation for object detection in mobile robotics. His work centers on developing high-quality simulation pipelines that generate diverse, realistic training data to strengthen perception models and reduce reliance on costly real-world data collection. By exploring techniques such as advanced compositing, domain randomization, and physically informed rendering, he aims to improve the robustness and generalizability of object detection systems operating in complex, dynamic environments.",
+      "Julio’s broader research interests span computer vision, robot autonomy, and the challenges of bridging the sim-to-real gap. He is particularly motivated by the problem of how mobile robots can reliably perceive and interpret the world using limited onboard resources. Through his efforts, he contributes to the lab’s mission of creating scalable, data-driven approaches for next-generation autonomous platforms."
+    ]
+  },
+  {
+    "name": "Simon Jaimes",
+    "photo": "77fa5dd6-e9da-4763-b742-9b5f7c84abbe.webp",
+    "paragraphs": [
+      "Simon Jaimes is a senior at the Computer Science Department at the University of Miami. His interests include machine learning and computer/robotic vision. Since joining RoboCanes in 2025, Simon has focused on implementation of segmentation models to extend existing pipeline."
+    ]
+  },
+  {
+    "name": "Christopher Duarte",
+    "photo": null,
+    "paragraphs": [
+      "Christopher Duarte is a doctoral student at the Computer Science department at the University of Miami. His research interests lie in autonomous navigation and localization, robotic simulation and human-robot interaction. He has joined RoboCanes lab in 2022 and has participated in RoboCup 2024 in Eindhoven, Netherlands."
+    ]
+  },
+  {
+    "name": "Shengxin (Anthony) Luo",
+    "photo": "tony.webp",
+    "paragraphs": [
+      "Shengxin (Anthony) Luo is a Ph. D. student and Dean's Fellow at the University of Miami Computer Science department, where he has been since 2016 as an undergraduate student. He has extensive knowledge in mathematics and has been awarded both Departmental Honor of Mathematics and Outstanding Senior in Mathematics from the Math department at UM. He has been a researcher in the RoboCanes lab since 2019, and his current research tasks are to program autonomous robots to perform complex and stable motion planning by utilizing concepts from algebraic and differential geometry. He participated in RoboCup Sydney DSPL league competition and is the designated team leader for the upcoming RoboCup 2021. He was also involved in several publications by the RoboCanes research group."
+    ]
+  },
+  {
+    "name": "Ubbo Visser",
+    "photo": "img_4685-2.webp",
+    "paragraphs": [
+      "Ubbo Visser is a computer science faculty and participated in the RoboCup community in various functions and teams since 2000. He started with the Soccer Simulation League (2D, 3D). He then founded more teams from the Bremen University in Germany (together with Thomas Roefer): The SSL team B-Smart and the German Team in the 4LL (also together with H.-D. Burkhard, Humboldt University Berlin). Since 2008, he works at the University of Miami where he founded the RoboCanes team. The team started with the 3D Soccer Simulation League and then moved to the SPL. The team is part of the @Home league (DSPL/HSR) community since 2018. He has taken an active role in the RoboCup community as member of TC, OC, Exec, and as a Trustee from 2007-2012 and 2018-present. He was Vice-President of RoboCup from 2018-2019. He co-organized RoboCup 2006 in Bremen."
+    ]
+  },
+  {
+    "name": "Christine Lisetti",
+    "photo": "img_4661.webp",
+    "paragraphs": [
+      "Christine Lisetti's long-term research goal is to create digital and engaging socially intelligent agents that can interact naturally with humans via expressive multi-modalities in a variety of contexts involving socio-emotional content (e.g. empathetic health coach, social companion, cyber-therapy, intelligent tutoring system, serious/educational game). Her research therefore lies at the intersection of human-computer interaction, affective computing (she co-founded the IEEE Transactions on Affective Computing), artificial intelligence, emotion and personality theories, social communication, and of disciplines providing the socio-emotional content where VISAGEs can be particularly helpful (e.g. healthcare, education)."
+    ]
+  }
+]

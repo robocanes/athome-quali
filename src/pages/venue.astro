@@ -1,55 +1,23 @@
 ---
-import Layout from "../layouts/Layout.astro";
-import PageHeading from "../components/PageHeading.astro";
-import Icon from "../components/Icon.astro";
-import { qualificationVideo, videoGroups } from "../data/videos";
-import { url } from "../lib/paths";
+import Interior from '../layouts/Interior.astro';
+const miami = 'https://www.cs.miami.edu/home/visser/';
+const archive = [
+  { title: 'Previous qualifications', items: [
+    ['2021 extra qualification · simulation', miami+'dspl-quali/HSR-pickplacebasket.mp4'], ['2020 qualification', miami+'dspl-quali/dspl2020-quali.mp4'],
+    ['2019 qualification', miami+'dspl-quali/dspl2019-quali.mp4'], ['2018 qualification', miami+'tmp/hsr/RoboCanes-VISAGE.mp4']
+  ]},
+  { title: 'Competition tasks', items: [
+    ['Bring Me challenge · World Robot Summit 2018', 'https://youtu.be/DiS9Y7cVZzQ?t=12537'], ['Navigation, interaction, and pick and place · 2018', miami+'hsr-videos/Nav-HRI-Pick-Place.mp4']
+  ]},
+  { title: 'Motion and manipulation', items: [
+    ['Opening a refrigerator · October 2018', 'https://www.cs.miami.edu/~visser/hsr-videos/fridge.mp4'], ['Gripper motion, front view · October 2018', miami+'hsr-videos/gripper-front.mp4'], ['Gripper motion, top view · October 2018', miami+'hsr-videos/gripper-top.mp4'], ['Opening a dishwasher · June 2018', 'https://www.cs.miami.edu/~visser/hsr-videos/Montreal2018-Dishwasher.mp4']
+  ]},
+  { title: 'Human–robot interaction', items: [
+    ['Posture mimicking and emotion mirroring · March 2021', miami+'hsr-videos/nHRI21.mp4'], ['Inverse trajectory planning for human pose prediction · June 2020', miami+'hsr-videos/itp.mp4'], ['Speech and person recognition · RoboCup 2018', miami+'hsr-videos/RoboCup-2018-RecognitionTest.mp4'], ['eEVA greeting · Konnichiwa', miami+'tmp/eeva-hsr/Konnichiwa.mp4'], ['eEVA greeting · Pound it', miami+'tmp/eeva-hsr/PoundItiPhone2.mov'], ['eEVA greeting · Shaka', miami+'tmp/eeva-hsr/ShakaPeteriPhone1.mov'], ['First impression of eEVA on HSR · February 2018', 'https://www.cs.miami.edu/~visser/hsr-videos/first-eEva.mp4']
+  ]}
+];
 ---
-
-<Layout title="Videos" active="Videos">
-  <PageHeading
-    eyebrow="From research to practice"
-    title="See the work in motion."
-    description="Qualification footage and research demonstrations from our Toyota HSR and RoboCanes–VISAGE projects."
-  />
-  <div class="container page-content">
-    <section class="video-feature">
-      <video
-        controls
-        preload="none"
-        poster={url("media/images/robocanesteamphoto-1-large.jpg")}
-        aria-label="RoboCanes 2026 qualification video"
-        ><source src={qualificationVideo} type="video/mp4" /><p>
-          <a href={qualificationVideo}>Open the 2026 qualification video.</a>
-        </p></video
-      ><div>
-        <p class="eyebrow">Latest available qualification video</p><h2>
-          RoboCanes 2026
-        </h2><p>
-          Watch our qualification footage from the HSR research program. Earlier
-          qualifications and individual research demonstrations are collected
-          below.
-        </p><a class="text-link" href={qualificationVideo}
-          >Open video directly (MP4)</a>
-      </div>
-    </section>
-    <div class="video-groups">
-      {
-        videoGroups.map((group) => (
-          <section class="video-group" id={group.id}>
-            <h2>{group.title}</h2>
-            {group.videos.map((v) => (
-              <a class="video-entry" href={v.url}>
-                <Icon name="play" size={20} />
-                <div>
-                  <h3>{v.title}</h3>
-                  <p>{v.detail}</p>
-                </div>
-              </a>
-            ))}
-          </section>
-        ))
-      }
-    </div>
-  </div>
-</Layout>
+<Interior href="venue.html"><section id="qualification"><h2>2026 qualification video</h2>
+<video class="video-player" aria-label="RoboCanes 2026 qualification demonstration" controls preload="none" playsinline poster="images/qualification.webp"><source src="media/files/robocanes_quali_2026.mp4" type="video/mp4"/></video>
+<p><a href="media/files/robocanes_quali_2026.mp4">Open the video file</a></p></section>
+<section><h2>Video archive</h2><div class="archive-grid">{archive.map(group => <div><h3>{group.title}</h3><ul>{group.items.map(([label,url]) => <li><a href={url}>{label}</a></li>)}</ul></div>)}</div></section></Interior>

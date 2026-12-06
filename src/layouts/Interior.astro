@@ -1,0 +1,16 @@
+---
+import Layout from './Layout.astro';
+import { sections } from '../data/sections';
+interface Props { href: string; title?: string; intro?: string }
+const { href, title, intro } = Astro.props;
+const section = sections.find(s => s.href === href);
+const heading = title ?? section?.title ?? 'Search';
+const description = intro ?? section?.summary ?? 'Search the qualification materials.';
+---
+<Layout title={heading} description={description} active={href}>
+  <div class="page-head"><div class="wrap">
+    <a class="breadcrumb" href="index.html">Qualification materials</a>
+    <h1>{heading}</h1><p>{description}</p>
+  </div></div>
+  <div class="wrap interior"><slot/></div>
+</Layout>
