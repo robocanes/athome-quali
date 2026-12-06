@@ -1,6 +1,5 @@
 ---
 import Interior from '../layouts/Interior.astro';
-import Icon from '../components/Icon.astro';
 const miami = 'https://www.cs.miami.edu/home/visser/';
 const archive = [
   { title: 'Previous qualifications', items: [
@@ -21,10 +20,8 @@ const archive = [
 ---
 <Interior href="venue.html"><section id="qualification"><h2>2027 qualification video</h2>
 <p>Fourier GR-2 humanoid robot · Open Platform League · RoboCup@Home 2027</p>
-<!-- Replace this placeholder with the 2027 qualification video when it is available. -->
-<div class="video-placeholder" role="note" aria-label="2027 qualification video coming soon">
-  <Icon name="play" size={44}/>
-  <strong>Video coming soon</strong>
-  <p>The 2027 qualification video will be added here.</p>
-</div></section>
+<video class="video-player" aria-label="RoboCanes 2027 qualification team video" controls preload="metadata" playsinline width="2560" height="1440">
+  <source src="media/files/Robocanes-Team-Video.mp4" type="video/mp4"/>
+  <p>Your browser does not support embedded video. <a href="media/files/Robocanes-Team-Video.mp4">Open the team video</a>.</p>
+</video></section>
 <section id="video-archive"><h2>Toyota HSR video archive</h2><p>These videos document RoboCanes’ earlier Toyota HSR platform in previous qualifications and competitions.</p><div class="archive-grid">{archive.map(group => <div><h3>{group.title}</h3><ul>{group.items.map(([label,url]) => <li><a href={url}>{label}</a></li>)}</ul></div>)}</div></section></Interior>
